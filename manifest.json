@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-26T17:03:28Z",
+ "updated": "2026-12-01T20:50:47Z",
  "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
  "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
  "collections": [
@@ -26,7 +26,7 @@
   },
   {
    "id": "space",
-   "count": 372,
+   "count": 371,
    "name": "Space"
   },
   {
@@ -23667,15 +23667,6 @@
    "w": 3840,
    "h": 2160,
    "s": 1379213,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/a-reddish-airglow-blankets-earth-beneath-the-milky-way.jpg",
-   "t": "A Reddish Airglow Blankets Earth Beneath The Milky Way",
-   "w": 3840,
-   "h": 2160,
-   "s": 3406355,
    "d": 1795630477
   },
   {
