@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:50:47Z",
+ "updated": "2026-12-02T00:55:41Z",
  "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
  "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
  "collections": [
@@ -31,7 +31,7 @@
   },
   {
    "id": "animals",
-   "count": 154,
+   "count": 153,
    "name": "Animals"
   },
   {
@@ -160,16 +160,6 @@
    "s": 1188764,
    "d": 1795632446,
    "a": "Tisha Mukherjee"
-  },
-  {
-   "c": "animals",
-   "f": "wallpapers/animals/axis-axis-crossing-the-road--chinmayisk.jpg",
-   "t": "Axis Axis Crossing The Road",
-   "w": 3110,
-   "h": 1749,
-   "s": 1363765,
-   "d": 1795632446,
-   "a": "Chinmayisk"
   },
   {
    "c": "animals",
