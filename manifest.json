@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02T00:55:41Z",
+ "updated": "2026-12-03T13:43:33Z",
  "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
  "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
  "collections": [
@@ -26,7 +26,7 @@
   },
   {
    "id": "space",
-   "count": 371,
+   "count": 370,
    "name": "Space"
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "id": "winter",
-   "count": 147,
+   "count": 148,
    "name": "Winter",
    "season": true
   }
@@ -24215,16 +24215,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/comet-tsuchinshanatlas-in-the-night-sky-over-tuntorp-3--w-carter.jpg",
-   "t": "Comet Tsuchinshanatlas In The Night Sky Over Tuntorp",
-   "w": 3840,
-   "h": 2160,
-   "s": 903041,
-   "d": 1795632465,
-   "a": "W Carter"
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/cosmic-fireworks--esa-hubble.jpg",
    "t": "Cosmic Fireworks",
    "w": 3840,
@@ -25392,13 +25382,16 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/humphreyspeak--johningraham.jpg",
+   "f": "wallpapers/space/humphreyspeak--johningraham~winter.jpg",
    "t": "Humphreyspeak",
    "w": 3840,
    "h": 2160,
    "s": 1671917,
    "d": 1795632465,
-   "a": "Johningraham"
+   "a": "Johningraham",
+   "tags": [
+    "winter"
+   ]
   },
   {
    "c": "space",
