@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-03T13:43:33Z",
+ "updated": "2026-12-08T07:45:41Z",
  "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
  "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
  "collections": [
   {
    "id": "architecture",
-   "count": 339,
+   "count": 340,
    "name": "Architecture"
   },
   {
@@ -26,7 +26,7 @@
   },
   {
    "id": "space",
-   "count": 370,
+   "count": 368,
    "name": "Space"
   },
   {
@@ -4803,6 +4803,16 @@
    "h": 1080,
    "s": 252981,
    "d": 1795545715
+  },
+  {
+   "c": "architecture",
+   "f": "wallpapers/architecture/unique-moment-with-the-moon-and-christ-the-redeemer-3--donatas-dabravolskas.jpg",
+   "t": "Unique Moment With The Moon And Christ The Redeemer",
+   "w": 3450,
+   "h": 1941,
+   "s": 1283623,
+   "d": 1795632465,
+   "a": "Donatas Dabravolskas"
   },
   {
    "c": "architecture",
@@ -26973,16 +26983,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/unique-moment-with-the-moon-and-christ-the-redeemer-3--donatas-dabravolskas.jpg",
-   "t": "Unique Moment With The Moon And Christ The Redeemer",
-   "w": 3450,
-   "h": 1941,
-   "s": 1283623,
-   "d": 1795632465,
-   "a": "Donatas Dabravolskas"
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/up-and-over--esa-hubble.jpg",
    "t": "Up And Over",
    "w": 3840,
@@ -27038,16 +27038,6 @@
    "s": 1124418,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/waxing-half-moon-over-brofjorden-1--w-carter.jpg",
-   "t": "Waxing Half Moon Over Brofjorden",
-   "w": 3840,
-   "h": 2160,
-   "s": 1151220,
-   "d": 1795632465,
-   "a": "W Carter"
   },
   {
    "c": "space",
