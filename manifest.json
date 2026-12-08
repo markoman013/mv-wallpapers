@@ -1,17 +1,17 @@
 {
  "version": 1,
- "updated": "2026-12-08T07:45:41Z",
+ "updated": "2026-12-08T23:10:22Z",
  "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
  "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
  "collections": [
   {
    "id": "architecture",
-   "count": 340,
+   "count": 339,
    "name": "Architecture"
   },
   {
    "id": "landscapes",
-   "count": 508,
+   "count": 507,
    "name": "Landscapes"
   },
   {
@@ -4403,16 +4403,6 @@
    "s": 2188872,
    "d": 1795632517,
    "a": "Ralf Roletschek"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/street-station-philadelphia--king-of-hearts.jpg",
-   "t": "Street Station Philadelphia",
-   "w": 3413,
-   "h": 1920,
-   "s": 1371859,
-   "d": 1795632517,
-   "a": "King Of Hearts"
   },
   {
    "c": "architecture",
@@ -15480,16 +15470,6 @@
    "tags": [
     "winter"
    ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/wisa-pod-ochodza-w-wojewodztwie-maopolskim--jakub-haun.jpg",
-   "t": "Wisa Pod Ochodza W Wojewodztwie Maopolskim",
-   "w": 3840,
-   "h": 2160,
-   "s": 2259155,
-   "d": 1795632628,
-   "a": "Jakub Haun"
   },
   {
    "c": "landscapes",
