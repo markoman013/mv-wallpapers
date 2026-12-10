@@ -179,7 +179,9 @@ are deleted as soon as the update finishes.
 
 ## Releases and versions
 
-- Any change under `plugin/` runs **Build MV Wallpapers Plugin**, which builds, signs and publishes a release.
+- **The admin app now lives in the private repo `mv-walls-admin`** (code, builds, releases, signing secret).
+  This repo no longer builds an app; the `plugin/` folder here stays only as the starting point for the public app.
+- Old notes from when the app was built here: any change under `plugin/` ran **Build MV Wallpapers Plugin**, which built, signed and published a release.
   Signing uses the secret `MV_KEYSTORE_BASE64`, with password and alias `mvwallpapers`.
 - **Version names:** `1.0.<run number − 12>`, i.e. 1.0.50, 1.0.51, …
   The update check compares the **build number** (`Build: N` in the release notes), so renaming
