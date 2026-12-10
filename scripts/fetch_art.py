@@ -240,7 +240,7 @@ def nasa() -> None:
 
 # Wikimedia Commons: featured pictures only (the community's best), searched with the MV-SOURCES keywords.
 WIKI_API = "https://commons.wikimedia.org/w/api.php"
-WIKI_UA = "mv-wallpapers/1.0 (https://github.com/markoman013/mv-wallpapers)"
+WIKI_UA = "mv-wallpapers/1.0 (https://github.com/markoman013/mv-walls)"
 WIKI_PER_KEYWORD = int(os.environ.get("WIKI_PER_KEYWORD") or 50)
 WIKI_ONLY = [c.strip() for c in (os.environ.get("WIKI_COLLECTIONS") or "").split(",") if c.strip()]
 WIKI_KEYWORDS = {

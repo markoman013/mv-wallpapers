@@ -39,7 +39,7 @@ WALLS = ROOT / "wallpapers"
 MANIFEST = ROOT / "manifest.json"
 THUMBS = ROOT / "thumbs"
 THUMB_WIDTH = 480
-REPO = os.environ.get("GITHUB_REPOSITORY", "markoman013/mv-wallpapers")
+REPO = os.environ.get("GITHUB_REPOSITORY", "markoman013/mv-walls")
 BRANCH = os.environ.get("WALLPAPER_BRANCH", "main")
 
 MAX_WIDTH = 3840

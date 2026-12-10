@@ -18,7 +18,7 @@ plus seasonal picks (Spring · Summer · Fall · Winter).
 ## Install
 
 1. Download the latest APK, **`MV-Wallpapers-Plugin-v….apk`**, from
-   **[Releases → latest](https://github.com/markoman013/mv-wallpapers/releases/latest)**.
+   **[Releases → latest](https://github.com/markoman013/mv-walls/releases/latest)**.
 2. Install it on your TV, using one of these:
    - the **Downloader** app on the TV (enter the link above), or
    - download it on your phone or computer and send it to the TV with a sideloading tool

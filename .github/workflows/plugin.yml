@@ -2,7 +2,7 @@ name: Build MV Wallpapers Plugin
 
 # Builds the APK whenever the plugin code changes (or when run by hand from
 # the Actions tab) and publishes it as a GitHub release:
-#   https://github.com/markoman013/mv-wallpapers/releases/latest
+#   https://github.com/markoman013/mv-walls/releases/latest
 # The plugin checks this release itself and offers the update.
 
 on:

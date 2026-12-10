@@ -28,7 +28,7 @@ from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = Path(".")
-UA = "mv-wallpapers-credits/1.0 (https://github.com/markoman013/mv-wallpapers)"
+UA = "mv-wallpapers-credits/1.0 (https://github.com/markoman013/mv-walls)"
 NGA_DATA = Path(os.environ.get("NGA_DATA", "nga/data"))
 RECHECK = os.environ.get("RECHECK", "false") == "true"  # look up everything again
 DEADLINE = time.time() + int(os.environ.get("RUN_SECONDS") or 5 * 3600)
