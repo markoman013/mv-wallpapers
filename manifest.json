@@ -1,65 +1,65 @@
 {
  "version": 1,
- "updated": "2026-12-10T09:34:08Z",
- "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
- "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
+ "updated": "2026-12-10T19:22:03Z",
+ "base": "https://raw.githubusercontent.com/markoman013/mv-walls/main/",
+ "page": "https://github.com/markoman013/mv-walls/blob/main/",
  "collections": [
   {
    "id": "architecture",
-   "count": 339,
+   "count": 302,
    "name": "Architecture"
   },
   {
    "id": "landscapes",
-   "count": 505,
+   "count": 439,
    "name": "Landscapes"
   },
   {
    "id": "sea",
-   "count": 287,
+   "count": 245,
    "name": "Sea"
   },
   {
    "id": "mountains",
-   "count": 394,
+   "count": 300,
    "name": "Mountains"
   },
   {
    "id": "space",
-   "count": 368,
+   "count": 275,
    "name": "Space"
   },
   {
    "id": "animals",
-   "count": 153,
+   "count": 152,
    "name": "Animals"
   },
   {
    "id": "art",
-   "count": 505,
+   "count": 503,
    "name": "Art"
   },
   {
    "id": "spring",
-   "count": 80,
+   "count": 64,
    "name": "Spring",
    "season": true
   },
   {
    "id": "summer",
-   "count": 353,
+   "count": 282,
    "name": "Summer",
    "season": true
   },
   {
    "id": "fall",
-   "count": 98,
+   "count": 75,
    "name": "Fall",
    "season": true
   },
   {
    "id": "winter",
-   "count": 147,
+   "count": 120,
    "name": "Winter",
    "season": true
   }
@@ -499,15 +499,6 @@
    "s": 266499,
    "d": 1795632446,
    "a": "Jj Harrison"
-  },
-  {
-   "c": "animals",
-   "f": "wallpapers/animals/eilat-dolphin-reef.jpg",
-   "t": "Eilat Dolphin Reef",
-   "w": 3840,
-   "h": 2160,
-   "s": 887107,
-   "d": 1795632446
   },
   {
    "c": "animals",
@@ -1837,15 +1828,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/big-ben-autumn-leaves.jpg",
-   "t": "Big Ben Autumn Leaves",
-   "w": 2560,
-   "h": 1440,
-   "s": 741912,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/bir-hakeim-bridge-paris--pierre-blache.jpg",
    "t": "Bir Hakeim Bridge Paris",
    "w": 3840,
@@ -1899,18 +1881,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/brent-tor-church~landscapes.jpg",
-   "t": "Brent Tor Church",
-   "w": 2500,
-   "h": 1407,
-   "s": 589302,
-   "d": 1795545705,
-   "tags": [
-    "landscapes"
-   ]
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/bridge-of-jacques-gabriel-in-blois-02--krzysztof-golik.jpg",
    "t": "Bridge Of Jacques Gabriel In Blois",
    "w": 3728,
@@ -1928,15 +1898,6 @@
    "s": 1983901,
    "d": 1795632517,
    "a": "Basile Morin"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/brixham-harbour.jpg",
-   "t": "Brixham Harbour",
-   "w": 3840,
-   "h": 2160,
-   "s": 999332,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -2312,19 +2273,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/daymark-tower-wheat-field~landscapes~summer.jpg",
-   "t": "Daymark Tower Wheat Field",
-   "w": 2500,
-   "h": 1406,
-   "s": 956994,
-   "d": 1795545705,
-   "tags": [
-    "landscapes",
-    "summer"
-   ]
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/downtown-pittsburgh-from-duquesne-incline-in-the-morning--dllu.jpg",
    "t": "Downtown Pittsburgh From Duquesne Incline In The Morning",
    "w": 3840,
@@ -2332,18 +2280,6 @@
    "s": 2442629,
    "d": 1795632517,
    "a": "Dllu"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/dunluce-castle-coast~sea.jpg",
-   "t": "Dunluce Castle Coast",
-   "w": 1920,
-   "h": 1080,
-   "s": 432348,
-   "d": 1795545705,
-   "tags": [
-    "sea"
-   ]
   },
   {
    "c": "architecture",
@@ -2500,15 +2436,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/gateshead-millennium-bridge.jpg",
-   "t": "Gateshead Millennium Bridge",
-   "w": 2880,
-   "h": 1620,
-   "s": 795995,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/general-rafael-urdaneta-bridge-view-from-the-lake-to-cabimas--wilfredor.jpg",
    "t": "General Rafael Urdaneta Bridge View From The Lake To Cabimas",
    "w": 3840,
@@ -2536,15 +2463,6 @@
    "s": 2993370,
    "d": 1795632517,
    "a": "Arild Vagen"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/gold-coast-night.jpg",
-   "t": "Gold Coast Night",
-   "w": 3536,
-   "h": 1989,
-   "s": 1015212,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -2578,15 +2496,6 @@
    "s": 1864373,
    "d": 1795632517,
    "a": "Frank Schulenburg"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/golden-gate-bridge-sunset.jpg",
-   "t": "Golden Gate Bridge Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1376443,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -2690,15 +2599,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/hillside-city.jpg",
-   "t": "Hillside City",
-   "w": 3361,
-   "h": 1891,
-   "s": 1421398,
-   "d": 1795554011
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/hong-kong-harbour-night--benh-lieu-song.jpg",
    "t": "Hong Kong Harbour Night",
    "w": 3228,
@@ -2726,15 +2626,6 @@
    "s": 2023441,
    "d": 1795632517,
    "a": "Ralf Roletschek"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/hotel-des-invalides.jpg",
-   "t": "Hotel Des Invalides",
-   "w": 3561,
-   "h": 2003,
-   "s": 2236761,
-   "d": 1795632517
   },
   {
    "c": "architecture",
@@ -2990,15 +2881,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/lakeside-city-aerial.jpg",
-   "t": "Lakeside City Aerial",
-   "w": 2044,
-   "h": 1150,
-   "s": 922190,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/las-vegas-the-strip--dietmar-rabich.jpg",
    "t": "Las Vegas The Strip",
    "w": 3840,
@@ -3026,33 +2908,6 @@
    "s": 1178744,
    "d": 1795632517,
    "a": "Basile Morin"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/london-at-night.jpg",
-   "t": "London At Night",
-   "w": 3399,
-   "h": 1912,
-   "s": 1330433,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/london-eye-big-ben.jpg",
-   "t": "London Eye Big Ben",
-   "w": 3840,
-   "h": 2160,
-   "s": 1537028,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/london-thames-dusk.jpg",
-   "t": "London Thames Dusk",
-   "w": 3399,
-   "h": 1912,
-   "s": 1418525,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -3249,15 +3104,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/moscow-building-on-kotelnicheskaya-full-view.jpg",
-   "t": "Moscow Building On Kotelnicheskaya Full View",
-   "w": 3840,
-   "h": 2160,
-   "s": 1634125,
-   "d": 1795632517
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/moscow-international-business-centre-marc--dmitry-a-mottl.jpg",
    "t": "Moscow International Business Centre Marc",
    "w": 3840,
@@ -3265,15 +3111,6 @@
    "s": 1460228,
    "d": 1795632517,
    "a": "Dmitry A Mottl"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/moskva-river-skyscraper-on-kotelnicheskaya-embankment.jpg",
-   "t": "Moskva River Skyscraper On Kotelnicheskaya Embankment",
-   "w": 3840,
-   "h": 2160,
-   "s": 2304418,
-   "d": 1795632517
   },
   {
    "c": "architecture",
@@ -3414,24 +3251,6 @@
    "s": 1014040,
    "d": 1795632517,
    "a": "Diliff"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/new-york-rooftops.jpg",
-   "t": "New York Rooftops",
-   "w": 2576,
-   "h": 1449,
-   "s": 938056,
-   "d": 1795554011
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/newcastle-red-sky.jpg",
-   "t": "Newcastle Red Sky",
-   "w": 3840,
-   "h": 2161,
-   "s": 1570732,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -3588,19 +3407,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/pirates-tower-beach~sea~summer.jpg",
-   "t": "Pirates Tower Beach",
-   "w": 2560,
-   "h": 1440,
-   "s": 625965,
-   "d": 1795545715,
-   "tags": [
-    "sea",
-    "summer"
-   ]
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/place-royale-and-notre-dame-des-victoires-at-night--wilfredor.jpg",
    "t": "Place Royale And Notre Dame Des Victoires At Night",
    "w": 3840,
@@ -3608,15 +3414,6 @@
    "s": 1933701,
    "d": 1795632517,
    "a": "Wilfredor"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/plane-over-the-sea.jpg",
-   "t": "Plane Over The Sea",
-   "w": 3840,
-   "h": 2160,
-   "s": 962866,
-   "d": 1795554011
   },
   {
    "c": "architecture",
@@ -3820,24 +3617,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/queenstown-hillside.jpg",
-   "t": "Queenstown Hillside",
-   "w": 3840,
-   "h": 2160,
-   "s": 1862764,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/queenstown-lake-aerial.jpg",
-   "t": "Queenstown Lake Aerial",
-   "w": 3840,
-   "h": 2160,
-   "s": 1886580,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/rapperswil-hafen--roland-zh.jpg",
    "t": "Rapperswil Hafen",
    "w": 3840,
@@ -3945,15 +3724,6 @@
    "s": 1367773,
    "d": 1795632517,
    "a": "Jebulon"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/salzburg-old-town.jpg",
-   "t": "Salzburg Old Town",
-   "w": 3840,
-   "h": 2160,
-   "s": 2225193,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -4100,15 +3870,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/seaside-apartments.jpg",
-   "t": "Seaside Apartments",
-   "w": 2000,
-   "h": 1125,
-   "s": 712448,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/seattle-i-5-skyline--dllu.jpg",
    "t": "Seattle I 5 Skyline",
    "w": 3840,
@@ -4116,15 +3877,6 @@
    "s": 1824205,
    "d": 1795632517,
    "a": "Dllu"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/seattle-sunrise.jpg",
-   "t": "Seattle Sunrise",
-   "w": 3840,
-   "h": 2160,
-   "s": 1171362,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -4221,15 +3973,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/skyline-with-crane.jpg",
-   "t": "Skyline With Crane",
-   "w": 3840,
-   "h": 2160,
-   "s": 654570,
-   "d": 1795554011
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/skyscraper-los-angeles-downtown--tuxyso.jpg",
    "t": "Skyscraper Los Angeles Downtown",
    "w": 3840,
@@ -4237,15 +3980,6 @@
    "s": 1659209,
    "d": 1795632517,
    "a": "Tuxyso"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/skyscrapers-looking-up.jpg",
-   "t": "Skyscrapers Looking Up",
-   "w": 3840,
-   "h": 2160,
-   "s": 1402969,
-   "d": 1795554011
   },
   {
    "c": "architecture",
@@ -4299,18 +4033,6 @@
    "s": 805581,
    "d": 1795632517,
    "a": "Daniel Schwen"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/st-marys-lighthouse-low-tide~sea.jpg",
-   "t": "St Marys Lighthouse Low Tide",
-   "w": 2999,
-   "h": 1687,
-   "s": 1237493,
-   "d": 1795545715,
-   "tags": [
-    "sea"
-   ]
   },
   {
    "c": "architecture",
@@ -4381,18 +4103,6 @@
    "s": 3494476,
    "d": 1795632517,
    "a": "Basile Morin"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/stonehenge-sunset~landscapes.jpg",
-   "t": "Stonehenge Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1266341,
-   "d": 1795545705,
-   "tags": [
-    "landscapes"
-   ]
   },
   {
    "c": "architecture",
@@ -4699,24 +4409,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/torquay-harbour-big-wheel.jpg",
-   "t": "Torquay Harbour Big Wheel",
-   "w": 2048,
-   "h": 1152,
-   "s": 709728,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/torquay-harbour-night.jpg",
-   "t": "Torquay Harbour Night",
-   "w": 3840,
-   "h": 2160,
-   "s": 1517152,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/torzhok-cathedral-of-saints-boris-and-gleb--alexander-novikov~winter.jpg",
    "t": "Torzhok Cathedral Of Saints Boris And Gleb",
    "w": 3840,
@@ -4750,33 +4442,6 @@
   },
   {
    "c": "architecture",
-   "f": "wallpapers/architecture/tower-bridge-sunset.jpg",
-   "t": "Tower Bridge Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1711489,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/tower-in-the-fog.jpg",
-   "t": "Tower In The Fog",
-   "w": 2900,
-   "h": 1631,
-   "s": 523559,
-   "d": 1795554011
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/tram-street-sunny-day.jpg",
-   "t": "Tram Street Sunny Day",
-   "w": 3840,
-   "h": 2160,
-   "s": 2174680,
-   "d": 1795545715
-  },
-  {
-   "c": "architecture",
    "f": "wallpapers/architecture/treptowers-alt-treptow-berlin-ako--ansgar-koreng.jpg",
    "t": "Treptowers Alt Treptow Berlin Ako",
    "w": 3840,
@@ -4784,15 +4449,6 @@
    "s": 2334785,
    "d": 1795632517,
    "a": "Ansgar Koreng"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/tyne-bridge-blue-hour.jpg",
-   "t": "Tyne Bridge Blue Hour",
-   "w": 1920,
-   "h": 1080,
-   "s": 252981,
-   "d": 1795545715
   },
   {
    "c": "architecture",
@@ -4823,15 +4479,6 @@
    "s": 1562916,
    "d": 1795632517,
    "a": "Tournasol7"
-  },
-  {
-   "c": "architecture",
-   "f": "wallpapers/architecture/vasco-da-gama-bridge.jpg",
-   "t": "Vasco Da Gama Bridge",
-   "w": 3836,
-   "h": 2158,
-   "s": 1718714,
-   "d": 1795632517
   },
   {
    "c": "architecture",
@@ -8638,15 +8285,6 @@
   },
   {
    "c": "art",
-   "f": "wallpapers/art/the-dogana-in-venice.jpg",
-   "t": "The Dogana In Venice",
-   "w": 3840,
-   "h": 2160,
-   "s": 3487919,
-   "d": 1795712212
-  },
-  {
-   "c": "art",
    "f": "wallpapers/art/the-dutch-fleet-passing-the-sound--f-c-lund.jpg",
    "t": "The Dutch Fleet Passing The Sound",
    "w": 3840,
@@ -9054,15 +8692,6 @@
    "s": 1755499,
    "d": 1795624686,
    "a": "John Ward Of Hull"
-  },
-  {
-   "c": "art",
-   "f": "wallpapers/art/the-piazzetta-in-venice.jpg",
-   "t": "The Piazzetta In Venice",
-   "w": 3840,
-   "h": 2160,
-   "s": 3412825,
-   "d": 1795712212
   },
   {
    "c": "art",
@@ -10162,15 +9791,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/acacia-in-ein-khadra-desert-oasis-00.jpg",
-   "t": "Acacia In Ein Khadra Desert Oasis",
-   "w": 3840,
-   "h": 2160,
-   "s": 2021925,
-   "d": 1795632628
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/aerial-image-of-grand-prismatic-spring--carsten-steger.jpg",
    "t": "Aerial Image Of Grand Prismatic Spring",
    "w": 3840,
@@ -10211,24 +9831,6 @@
    "tags": [
     "winter"
    ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/antelope-canyon-glow.jpg",
-   "t": "Antelope Canyon Glow",
-   "w": 3840,
-   "h": 2160,
-   "s": 953808,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/antelope-canyon.jpg",
-   "t": "Antelope Canyon",
-   "w": 3840,
-   "h": 2160,
-   "s": 1108350,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -10374,42 +9976,6 @@
    "s": 1099618,
    "d": 1795632628,
    "a": "Moahim",
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/autumn-hills~fall.jpg",
-   "t": "Autumn Hills",
-   "w": 2845,
-   "h": 1600,
-   "s": 991611,
-   "d": 1795545705,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/autumn-lake-valley~fall.jpg",
-   "t": "Autumn Lake Valley",
-   "w": 3840,
-   "h": 2160,
-   "s": 1828400,
-   "d": 1795545705,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/autumn-overlook-sunset~fall.jpg",
-   "t": "Autumn Overlook Sunset",
-   "w": 2048,
-   "h": 1152,
-   "s": 486923,
-   "d": 1795545705,
    "tags": [
     "fall"
    ]
@@ -10604,15 +10170,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/braided-river-aerial.jpg",
-   "t": "Braided River Aerial",
-   "w": 2048,
-   "h": 1152,
-   "s": 548470,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/breathtaking-beauty-of-dzukou-valley-in-manipur-nagaland-bor--samudra-b.jpg",
    "t": "Breathtaking Beauty Of Dzukou Valley In Manipur Nagaland Bor",
    "w": 3838,
@@ -10673,18 +10230,6 @@
    "s": 1975170,
    "d": 1795632628,
    "a": "Andreas F Borchert"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/canyonlands-sunrise~fall.jpg",
-   "t": "Canyonlands Sunrise",
-   "w": 3840,
-   "h": 2160,
-   "s": 1837368,
-   "d": 1795545705,
-   "tags": [
-    "fall"
-   ]
   },
   {
    "c": "landscapes",
@@ -10955,27 +10500,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/crater-lake-in-snow~winter.jpg",
-   "t": "Crater Lake In Snow",
-   "w": 3840,
-   "h": 2160,
-   "s": 1226318,
-   "d": 1795545705,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/crater-lake-phantom-ship.jpg",
-   "t": "Crater Lake Phantom Ship",
-   "w": 3840,
-   "h": 2160,
-   "s": 1781410,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/crepuscular-rays-and-dead-trees-at-mammoth-hot-springs--brocken-inaglory.jpg",
    "t": "Crepuscular Rays And Dead Trees At Mammoth Hot Springs",
    "w": 2000,
@@ -11029,15 +10553,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/dark-hedges.jpg",
-   "t": "Dark Hedges",
-   "w": 1920,
-   "h": 1080,
-   "s": 803810,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/dawn-in-puerto-encantado--paolo-costa-baldi.jpg",
    "t": "Dawn In Puerto Encantado",
    "w": 2537,
@@ -11088,15 +10603,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/delicate-arch.jpg",
-   "t": "Delicate Arch",
-   "w": 3840,
-   "h": 2160,
-   "s": 1229791,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/delleboersterheide-natuurgebied-van-het-it-fryske-gea--agnes-monkelbaan.jpg",
    "t": "Delleboersterheide Natuurgebied Van Het It Fryske Gea",
    "w": 3840,
@@ -11114,15 +10620,6 @@
    "s": 1144696,
    "d": 1795632628,
    "a": "George Chernilevsky"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/desert-pinnacle-dusk.jpg",
-   "t": "Desert Pinnacle Dusk",
-   "w": 3840,
-   "h": 2160,
-   "s": 914577,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -11166,15 +10663,6 @@
    "s": 1090772,
    "d": 1795632628,
    "a": "Basile Morin"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/dragon-blood-tree.jpg",
-   "t": "Dragon Blood Tree",
-   "w": 2500,
-   "h": 1406,
-   "s": 899324,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -11566,15 +11054,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/eroded-chalk-canyon.jpg",
-   "t": "Eroded Chalk Canyon",
-   "w": 3840,
-   "h": 2160,
-   "s": 2571605,
-   "d": 1795632628
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/ethiopia-lake-assale--thomas-fuhrmann.jpg",
    "t": "Ethiopia Lake Assale",
    "w": 3840,
@@ -11645,24 +11124,6 @@
    "s": 2187913,
    "d": 1795632628,
    "a": "Dietmar Rabich"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/faroe-cliff-lake.jpg",
-   "t": "Faroe Cliff Lake",
-   "w": 3072,
-   "h": 1728,
-   "s": 1026345,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/faroe-fjord-view.jpg",
-   "t": "Faroe Fjord View",
-   "w": 3072,
-   "h": 1728,
-   "s": 976100,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -11748,15 +11209,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/fjord-and-lone-tree.jpg",
-   "t": "Fjord And Lone Tree",
-   "w": 2003,
-   "h": 1127,
-   "s": 700674,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/fleur-de-givre--annick-monnier~winter.jpg",
    "t": "Fleur De Givre",
    "w": 3072,
@@ -11796,19 +11248,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/forest-boardwalk-waterfall~spring~summer.jpg",
-   "t": "Forest Boardwalk Waterfall",
-   "w": 2560,
-   "h": 1440,
-   "s": 1187979,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/forest-road-slavne--george-chernilevsky~winter.jpg",
    "t": "Forest Road Slavne",
    "w": 3840,
@@ -11831,19 +11270,6 @@
    "a": "Khoroshkov",
    "tags": [
     "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/forest-waterfall~spring~summer.jpg",
-   "t": "Forest Waterfall",
-   "w": 1920,
-   "h": 1080,
-   "s": 1058086,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
    ]
   },
   {
@@ -12072,15 +11498,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/grand-canyon-north-rim.jpg",
-   "t": "Grand Canyon North Rim",
-   "w": 3840,
-   "h": 2160,
-   "s": 1531201,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/grand-canyon-powell-point-evening-light--tuxyso.jpg",
    "t": "Grand Canyon Powell Point Evening Light",
    "w": 3840,
@@ -12101,15 +11518,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/grand-canyon-stormy-sunset.jpg",
-   "t": "Grand Canyon Stormy Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1199352,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/grand-prismatic-spring--jim-peaco-national-park-service.jpg",
    "t": "Grand Prismatic Spring",
    "w": 1999,
@@ -12127,28 +11535,6 @@
    "s": 1842618,
    "d": 1795632628,
    "a": "Basile Morin"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/green-canyon-waterfall.jpg",
-   "t": "Green Canyon Waterfall",
-   "w": 2400,
-   "h": 1350,
-   "s": 1147559,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/green-terraced-valley~spring~summer.jpg",
-   "t": "Green Terraced Valley",
-   "w": 2880,
-   "h": 1620,
-   "s": 1237787,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
-   ]
   },
   {
    "c": "landscapes",
@@ -12198,15 +11584,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/guilin-karst-valley.jpg",
-   "t": "Guilin Karst Valley",
-   "w": 3840,
-   "h": 2160,
-   "s": 2639273,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/gullfoss-suurland-islandia--diego-delso.jpg",
    "t": "Gullfoss Suurland Islandia",
    "w": 3840,
@@ -12227,15 +11604,6 @@
    "tags": [
     "winter"
    ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/haleakala-sea-of-clouds.jpg",
-   "t": "Haleakala Sea Of Clouds",
-   "w": 2048,
-   "h": 1152,
-   "s": 382110,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -12377,18 +11745,6 @@
    "a": "Sh1019",
    "tags": [
     "summer"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/ice-cave~winter.jpg",
-   "t": "Ice Cave",
-   "w": 3840,
-   "h": 2160,
-   "s": 2005268,
-   "d": 1795545705,
-   "tags": [
-    "winter"
    ]
   },
   {
@@ -12738,15 +12094,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/landscape-arch.jpg",
-   "t": "Landscape Arch",
-   "w": 3470,
-   "h": 1952,
-   "s": 1566862,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/landscape-during-laugavegur-hiking-trail-2-ca-reduced--chmee2.jpg",
    "t": "Landscape During Laugavegur Hiking Trail 2 Ca Reduced",
    "w": 3840,
@@ -12893,15 +12240,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/loch-and-pine.jpg",
-   "t": "Loch And Pine",
-   "w": 2048,
-   "h": 1152,
-   "s": 686915,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/lofoten-norway--johannes-groll-followhansi.jpg",
    "t": "Lofoten Norway",
    "w": 3840,
@@ -13031,15 +12369,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/mcginnis-lake.jpg",
-   "t": "Mcginnis Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 2209136,
-   "d": 1795632628
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/meadow-in-the-smoky-mountains--rhododendrites~spring.jpg",
    "t": "Meadow In The Smoky Mountains",
    "w": 3840,
@@ -13096,24 +12425,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/meteora-rocks.jpg",
-   "t": "Meteora Rocks",
-   "w": 2560,
-   "h": 1440,
-   "s": 691303,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/meteora-sunset.jpg",
-   "t": "Meteora Sunset",
-   "w": 3041,
-   "h": 1711,
-   "s": 1481374,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/mininskiye-stolby-divniye-gory-yenisei-river-divnogorsk-russ--vyacheslav-argenbe.jpg",
    "t": "Mininskiye Stolby Divniye Gory Yenisei River Divnogorsk Russ",
    "w": 3840,
@@ -13134,18 +12445,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/misty-autumn-forest-slope~fall.jpg",
-   "t": "Misty Autumn Forest Slope",
-   "w": 3000,
-   "h": 1688,
-   "s": 1313209,
-   "d": 1795632628,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/mns-klint-beech-trees-in-gorge--slaunger.jpg",
    "t": "Mns Klint Beech Trees In Gorge",
    "w": 3840,
@@ -13156,24 +12455,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/mojave-dunes-day.jpg",
-   "t": "Mojave Dunes Day",
-   "w": 3840,
-   "h": 2160,
-   "s": 907815,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/mojave-dunes-night.jpg",
-   "t": "Mojave Dunes Night",
-   "w": 3840,
-   "h": 2160,
-   "s": 917240,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/montmorency-waterfall-quebec-quebec--wilfredor.jpg",
    "t": "Montmorency Waterfall Quebec Quebec",
    "w": 3545,
@@ -13181,15 +12462,6 @@
    "s": 2575215,
    "d": 1795632628,
    "a": "Wilfredor"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/monument-valley-sunset.jpg",
-   "t": "Monument Valley Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 913119,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -13455,15 +12727,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/old-man-of-storr.jpg",
-   "t": "Old Man Of Storr",
-   "w": 2999,
-   "h": 1687,
-   "s": 1226451,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/olive-groves-fields-spello-umbria--timothy-a-gonsalves.jpg",
    "t": "Olive Groves Fields Spello Umbria",
    "w": 3840,
@@ -13650,24 +12913,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/pink-lake-reflection.jpg",
-   "t": "Pink Lake Reflection",
-   "w": 3840,
-   "h": 2160,
-   "s": 695456,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/pink-layered-hills.jpg",
-   "t": "Pink Layered Hills",
-   "w": 3840,
-   "h": 2160,
-   "s": 131653,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/pirogue-running-on-the-mekong-at-sunset-with-pink-clouds--basile-morin.jpg",
    "t": "Pirogue Running On The Mekong At Sunset With Pink Clouds",
    "w": 3840,
@@ -13675,15 +12920,6 @@
    "s": 1427996,
    "d": 1795632628,
    "a": "Basile Morin"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/plane-window-view.jpg",
-   "t": "Plane Window View",
-   "w": 3024,
-   "h": 1701,
-   "s": 401523,
-   "d": 1795554011
   },
   {
    "c": "landscapes",
@@ -13743,18 +12979,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/rail-tracks-and-cherry-trees-in-ashino-park~spring.jpg",
-   "t": "Rail Tracks And Cherry Trees In Ashino Park",
-   "w": 3840,
-   "h": 2160,
-   "s": 3301838,
-   "d": 1795632628,
-   "tags": [
-    "spring"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/rapsfeld--daniel-schwen~spring.jpg",
    "t": "Rapsfeld",
    "w": 2400,
@@ -13775,15 +12999,6 @@
    "s": 2868096,
    "d": 1795632628,
    "a": "Abdulmominbd"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/red-boulders-dusk.jpg",
-   "t": "Red Boulders Dusk",
-   "w": 3840,
-   "h": 2160,
-   "s": 1517715,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -13842,19 +13057,6 @@
    "a": "Kabelleger David Gubler",
    "tags": [
     "winter"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/rice-terraces-valley~spring~summer.jpg",
-   "t": "Rice Terraces Valley",
-   "w": 3840,
-   "h": 2160,
-   "s": 1781600,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
    ]
   },
   {
@@ -13945,15 +13147,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/rocky-lakeshore.jpg",
-   "t": "Rocky Lakeshore",
-   "w": 3840,
-   "h": 2160,
-   "s": 2163908,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/roquebrun-and-orb-river-cf02--christian-ferrer.jpg",
    "t": "Roquebrun And Orb River Cf02",
    "w": 3627,
@@ -14013,15 +13206,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/saguaro-sunset.jpg",
-   "t": "Saguaro Sunset",
-   "w": 3200,
-   "h": 1800,
-   "s": 1245700,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/salagou-lake-celles-cf01--christian-ferrer.jpg",
    "t": "Salagou Lake Celles Cf01",
    "w": 3840,
@@ -14069,15 +13253,6 @@
    "s": 746365,
    "d": 1795632628,
    "a": "Ted Ns"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/sand-dunes.jpg",
-   "t": "Sand Dunes",
-   "w": 2152,
-   "h": 1211,
-   "s": 283898,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -14243,18 +13418,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/snow-drift-on-the-rocks~winter.jpg",
-   "t": "Snow Drift On The Rocks",
-   "w": 3840,
-   "h": 2160,
-   "s": 2981322,
-   "d": 1795632628,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/snowy-cabin-at-sunset--vitalii-bashkatov~winter.jpg",
    "t": "Snowy Cabin At Sunset",
    "w": 3840,
@@ -14262,18 +13425,6 @@
    "s": 1252318,
    "d": 1795632628,
    "a": "Vitalii Bashkatov",
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/snowy-hut-in-the-mountains~winter.jpg",
-   "t": "Snowy Hut In The Mountains",
-   "w": 2500,
-   "h": 1406,
-   "s": 592102,
-   "d": 1795632628,
    "tags": [
     "winter"
    ]
@@ -14449,15 +13600,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/sunbeams-on-the-coast.jpg",
-   "t": "Sunbeams On The Coast",
-   "w": 3840,
-   "h": 2160,
-   "s": 1598353,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/sunflower-head--george-chernilevsky~summer.jpg",
    "t": "Sunflower Head",
    "w": 3840,
@@ -14598,18 +13740,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/sunset-pond-in-the-hills~fall.jpg",
-   "t": "Sunset Pond In The Hills",
-   "w": 2048,
-   "h": 1152,
-   "s": 397699,
-   "d": 1795545705,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/sunset-port-launey-road-port-glaud-mahe-seychelles-2--norbertnagel.jpg",
    "t": "Sunset Port Launey Road Port Glaud Mahe Seychelles",
    "w": 2876,
@@ -14659,28 +13789,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/swiss-hills-and-alps~spring~summer.jpg",
-   "t": "Swiss Hills And Alps",
-   "w": 2926,
-   "h": 1646,
-   "s": 1181627,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/swiss-lake-forest.jpg",
-   "t": "Swiss Lake Forest",
-   "w": 3840,
-   "h": 2160,
-   "s": 1387080,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/tad-hang-waterfalls-at-sunset-tad-lo-village-bolaven-plateau--basile-morin.jpg",
    "t": "Tad Hang Waterfalls At Sunset Tad Lo Village Bolaven Plateau",
    "w": 3840,
@@ -14711,24 +13819,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/tam-za-tumanamy-goverla.jpg",
-   "t": "Tam Za Tumanamy Goverla",
-   "w": 3840,
-   "h": 2160,
-   "s": 700615,
-   "d": 1795632628
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/taranaki-forest-lake.jpg",
-   "t": "Taranaki Forest Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 1927370,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/tarvasjogi-dets--ireen-trummer~winter.jpg",
    "t": "Tarvasjogi Dets",
    "w": 3840,
@@ -14755,19 +13845,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/teton-wildflowers~spring~summer.jpg",
-   "t": "Teton Wildflowers",
-   "w": 2560,
-   "h": 1440,
-   "s": 957383,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/texturas-da-gruta-da-lapinha--rafael-rodrigues-camargo.jpg",
    "t": "Texturas Da Gruta Da Lapinha",
    "w": 3840,
@@ -14775,15 +13852,6 @@
    "s": 2242307,
    "d": 1795632628,
    "a": "Rafael Rodrigues Camargo"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/the-wave-arizona.jpg",
-   "t": "The Wave Arizona",
-   "w": 2000,
-   "h": 1125,
-   "s": 724980,
-   "d": 1795545705
   },
   {
    "c": "landscapes",
@@ -15077,15 +14145,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/valley-of-fire-road.jpg",
-   "t": "Valley Of Fire Road",
-   "w": 3840,
-   "h": 2160,
-   "s": 2111789,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/valley-of-tasman-river-nz-12--krzysztof-golik.jpg",
    "t": "Valley Of Tasman River Nz",
    "w": 3349,
@@ -15271,18 +14330,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/wanaka-tree-autumn~fall.jpg",
-   "t": "Wanaka Tree Autumn",
-   "w": 3840,
-   "h": 2160,
-   "s": 1458500,
-   "d": 1795545705,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/wandelen-over-de-planken-wambuis-vanuit-mossel--agnes-monkelbaan.jpg",
    "t": "Wandelen Over De Planken Wambuis Vanuit Mossel",
    "w": 3840,
@@ -15363,31 +14410,6 @@
    "s": 1321139,
    "d": 1795632628,
    "a": "Basile Morin"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/waterfall-lagoon~summer.jpg",
-   "t": "Waterfall Lagoon",
-   "w": 3840,
-   "h": 2160,
-   "s": 1694730,
-   "d": 1795545705,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/wildflowers-forest-dusk~spring~summer.jpg",
-   "t": "Wildflowers Forest Dusk",
-   "w": 2999,
-   "h": 1687,
-   "s": 999608,
-   "d": 1795545705,
-   "tags": [
-    "spring",
-    "summer"
-   ]
   },
   {
    "c": "landscapes",
@@ -15530,15 +14552,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/zabriskie-point.jpg",
-   "t": "Zabriskie Point",
-   "w": 3683,
-   "h": 2072,
-   "s": 2612612,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/zhuravlyne-ozero--medoffer.jpg",
    "t": "Zhuravlyne Ozero",
    "w": 3840,
@@ -15549,24 +14562,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/zion-canyon-overlook.jpg",
-   "t": "Zion Canyon Overlook",
-   "w": 3840,
-   "h": 2160,
-   "s": 1533932,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/zion-canyon.jpg",
-   "t": "Zion Canyon",
-   "w": 3840,
-   "h": 2160,
-   "s": 1937193,
-   "d": 1795545705
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/zorza-polarna-lucim-01--aneta-p.jpg",
    "t": "Zorza Polarna Lucim",
    "w": 3840,
@@ -15574,18 +14569,6 @@
    "s": 1055681,
    "d": 1795632628,
    "a": "Aneta P"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/abraham-lake-ice-bubbles~winter.jpg",
-   "t": "Abraham Lake Ice Bubbles",
-   "w": 2048,
-   "h": 1152,
-   "s": 454043,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
   },
   {
    "c": "mountains",
@@ -15659,52 +14642,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/alone-in-the-unspoilt-wilderness--david-marcu-davidmarcu.jpg",
-   "t": "Alone In The Unspoilt Wilderness",
-   "w": 3506,
-   "h": 1972,
-   "s": 877496,
-   "d": 1795632572,
-   "a": "David Marcu Davidmarcu"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/alpine-dam-lake~summer.jpg",
-   "t": "Alpine Dam Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 1224958,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/alpine-lake-in-the-crags~summer.jpg",
-   "t": "Alpine Lake In The Crags",
-   "w": 2500,
-   "h": 1406,
-   "s": 976798,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/alpine-ridges-golden-sky~fall.jpg",
-   "t": "Alpine Ridges Golden Sky",
-   "w": 3840,
-   "h": 2160,
-   "s": 1284112,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/alte-prager-huette--rafael-brix.jpg",
    "t": "Alte Prager Huette",
    "w": 2731,
@@ -15722,18 +14659,6 @@
    "s": 1508213,
    "d": 1795632572,
    "a": "Vyacheslav Argenberg"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/ama-dablam-sunset~winter.jpg",
-   "t": "Ama Dablam Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1301612,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
   },
   {
    "c": "mountains",
@@ -15759,18 +14684,6 @@
    "a": "Paolo Costa Baldi",
    "tags": [
     "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/andes-turquoise-lake~summer.jpg",
-   "t": "Andes Turquoise Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 2373789,
-   "d": 1795545692,
-   "tags": [
     "summer"
    ]
   },
@@ -15839,30 +14752,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/assiniboine-larches~fall.jpg",
-   "t": "Assiniboine Larches",
-   "w": 3840,
-   "h": 2160,
-   "s": 2516380,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/autumn-alpine-lake~fall.jpg",
-   "t": "Autumn Alpine Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 1843056,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/autumn-mountain-meadow--moahim~fall.jpg",
    "t": "Autumn Mountain Meadow",
    "w": 2496,
@@ -15870,42 +14759,6 @@
    "s": 1212747,
    "d": 1795632572,
    "a": "Moahim",
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/autumn-mountain-valley~fall.jpg",
-   "t": "Autumn Mountain Valley",
-   "w": 2890,
-   "h": 1626,
-   "s": 1162620,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/autumn-peaks-fiery-sky~fall.jpg",
-   "t": "Autumn Peaks Fiery Sky",
-   "w": 2999,
-   "h": 1687,
-   "s": 1134940,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/autumn-valley-peaks~fall.jpg",
-   "t": "Autumn Valley Peaks",
-   "w": 3840,
-   "h": 2160,
-   "s": 1659027,
-   "d": 1795545692,
    "tags": [
     "fall"
    ]
@@ -16119,15 +14972,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/blue-mountain-ranges.jpg",
-   "t": "Blue Mountain Ranges",
-   "w": 2048,
-   "h": 1152,
-   "s": 429571,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/blue-mountain-ridges--petrovnik.jpg",
    "t": "Blue Mountain Ridges",
    "w": 3840,
@@ -16208,18 +15052,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/burabay-winter~winter.jpg",
-   "t": "Burabay Winter",
-   "w": 3413,
-   "h": 1920,
-   "s": 1724316,
-   "d": 1795632572,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/byron-glacier-ak--ianare-sevi.jpg",
    "t": "Byron Glacier Ak",
    "w": 3794,
@@ -16237,18 +15069,6 @@
    "s": 3073311,
    "d": 1795632572,
    "a": "Michal Klajban"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/canmore-reflection~summer.jpg",
-   "t": "Canmore Reflection",
-   "w": 3840,
-   "h": 2160,
-   "s": 1708227,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "mountains",
@@ -16427,31 +15247,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/dolomites-flower-meadow~spring~summer.jpg",
-   "t": "Dolomites Flower Meadow",
-   "w": 3072,
-   "h": 1728,
-   "s": 1352276,
-   "d": 1795545692,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/dolomites-rosengarten~summer.jpg",
-   "t": "Dolomites Rosengarten",
-   "w": 2048,
-   "h": 1152,
-   "s": 426607,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/dombay-dzhuguturlyuchat-massif-and-glacier-caucasus-mountain--vyacheslav-argenbe.jpg",
    "t": "Dombay Dzhuguturlyuchat Massif And Glacier Caucasus Mountain",
    "w": 3840,
@@ -16479,24 +15274,6 @@
    "s": 1239552,
    "d": 1795632572,
    "a": "Wolfgang Moroder"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/el-capitan-and-pines.jpg",
-   "t": "El Capitan And Pines",
-   "w": 3840,
-   "h": 2160,
-   "s": 1496028,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/el-capitan-golden-light.jpg",
-   "t": "El Capitan Golden Light",
-   "w": 3840,
-   "h": 2160,
-   "s": 2083318,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -16690,15 +15467,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/fitz-roy-sunrise.jpg",
-   "t": "Fitz Roy Sunrise",
-   "w": 3840,
-   "h": 2160,
-   "s": 1082945,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/fjallsarlon-glacier-lake-iceland--jakub-haun.jpg",
    "t": "Fjallsarlon Glacier Lake Iceland",
    "w": 3840,
@@ -16706,15 +15474,6 @@
    "s": 2262962,
    "d": 1795632572,
    "a": "Jakub Haun"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/fjord-reflection-clouds.jpg",
-   "t": "Fjord Reflection Clouds",
-   "w": 3840,
-   "h": 2160,
-   "s": 856440,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -16751,18 +15510,6 @@
    "a": "Wo",
    "tags": [
     "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/frosted-mountain-forest~winter.jpg",
-   "t": "Frosted Mountain Forest",
-   "w": 3840,
-   "h": 2160,
-   "s": 2837734,
-   "d": 1795632572,
-   "tags": [
-    "winter"
    ]
   },
   {
@@ -16824,18 +15571,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/glacial-lake-aerial~summer.jpg",
-   "t": "Glacial Lake Aerial",
-   "w": 3840,
-   "h": 2160,
-   "s": 989126,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/glaciar-margerie-parque-nacional-bahia-del-glaciar-alaska-es--diego-delso.jpg",
    "t": "Glaciar Margerie Parque Nacional Bahia Del Glaciar Alaska Es",
    "w": 3755,
@@ -16843,18 +15578,6 @@
    "s": 1646926,
    "d": 1795632572,
    "a": "Diego Delso"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/glacier-and-golden-larches~fall.jpg",
-   "t": "Glacier And Golden Larches",
-   "w": 3840,
-   "h": 2160,
-   "s": 2680421,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
   },
   {
    "c": "mountains",
@@ -16868,18 +15591,6 @@
    "tags": [
     "spring",
     "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/glacier-bay~winter.jpg",
-   "t": "Glacier Bay",
-   "w": 3840,
-   "h": 2160,
-   "s": 1637431,
-   "d": 1795545692,
-   "tags": [
-    "winter"
    ]
   },
   {
@@ -16917,18 +15628,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/glacier-lake-and-pines~summer.jpg",
-   "t": "Glacier Lake And Pines",
-   "w": 2508,
-   "h": 1411,
-   "s": 914645,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/glacier-point-at-sunset-yosemite-np-ca-us--diliff.jpg",
    "t": "Glacier Point At Sunset Yosemite Np Ca Us",
    "w": 3020,
@@ -16959,18 +15658,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/glowing-snow-massif~winter.jpg",
-   "t": "Glowing Snow Massif",
-   "w": 3840,
-   "h": 2160,
-   "s": 2173048,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/gokyo-ri-summit-gokyo-lake-nepal-himalayas--vyacheslav-argenberg.jpg",
    "t": "Gokyo Ri Summit Gokyo Lake Nepal Himalayas",
    "w": 3840,
@@ -16981,63 +15668,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/golden-larches-below-glaciers~fall.jpg",
-   "t": "Golden Larches Below Glaciers",
-   "w": 3317,
-   "h": 1866,
-   "s": 2813901,
-   "d": 1795632572,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/golden-larches-sunburst~fall.jpg",
-   "t": "Golden Larches Sunburst",
-   "w": 3840,
-   "h": 2160,
-   "s": 1768729,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/golden-snow-peaks~winter.jpg",
-   "t": "Golden Snow Peaks",
-   "w": 2560,
-   "h": 1440,
-   "s": 484954,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/gorge-above-the-clouds.jpg",
-   "t": "Gorge Above The Clouds",
-   "w": 3840,
-   "h": 2160,
-   "s": 1830496,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/grand-teton-alpenglow~summer.jpg",
-   "t": "Grand Teton Alpenglow",
-   "w": 3840,
-   "h": 2160,
-   "s": 1041741,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/greece-ktiponissi-dirfys--jebulon.jpg",
    "t": "Greece Ktiponissi Dirfys",
    "w": 3840,
@@ -17045,44 +15675,6 @@
    "s": 1519495,
    "d": 1795632572,
    "a": "Jebulon"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/green-meadow-peak~spring~summer.jpg",
-   "t": "Green Meadow Peak",
-   "w": 3840,
-   "h": 2160,
-   "s": 1861502,
-   "d": 1795545692,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/green-peaks-turquoise-bay~summer.jpg",
-   "t": "Green Peaks Turquoise Bay",
-   "w": 3840,
-   "h": 2160,
-   "s": 2886632,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/green-ridge-trail~spring~summer.jpg",
-   "t": "Green Ridge Trail",
-   "w": 3840,
-   "h": 2160,
-   "s": 2276288,
-   "d": 1795545692,
-   "tags": [
-    "spring",
-    "summer"
-   ]
   },
   {
    "c": "mountains",
@@ -17132,24 +15724,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/half-dome-golden-clouds.jpg",
-   "t": "Half Dome Golden Clouds",
-   "w": 3840,
-   "h": 2160,
-   "s": 1759373,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/half-dome-pink-sky.jpg",
-   "t": "Half Dome Pink Sky",
-   "w": 3840,
-   "h": 2160,
-   "s": 1846444,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/half-dome-with-eastern-yosemite-valley--thomas-wolf~summer.jpg",
    "t": "Half Dome With Eastern Yosemite Valley",
    "w": 3840,
@@ -17186,18 +15760,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/hidden-lake-mountain-goat~summer.jpg",
-   "t": "Hidden Lake Mountain Goat",
-   "w": 3840,
-   "h": 2160,
-   "s": 993427,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/hidden-peak-fire-lookout-at-sunset-with-smokey-haze-from-nea--nick-archibald.jpg",
    "t": "Hidden Peak Fire Lookout At Sunset With Smokey Haze From Nea",
    "w": 3408,
@@ -17205,18 +15767,6 @@
    "s": 1767638,
    "d": 1795632572,
    "a": "Nick Archibald"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/himalaya-snow-wall~winter.jpg",
-   "t": "Himalaya Snow Wall",
-   "w": 3840,
-   "h": 2160,
-   "s": 1553474,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
   },
   {
    "c": "mountains",
@@ -17385,18 +15935,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/kananaskis-autumn-lake~fall.jpg",
-   "t": "Kananaskis Autumn Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 2479824,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/karawanks-from-lake-bled--krzysztof-golik~summer.jpg",
    "t": "Karawanks From Lake Bled",
    "w": 2530,
@@ -17450,15 +15988,6 @@
    "tags": [
     "summer"
    ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/kirkjufell-waterfall-iceland.jpg",
-   "t": "Kirkjufell Waterfall Iceland",
-   "w": 2000,
-   "h": 1125,
-   "s": 707926,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -17670,20 +16199,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/lake-thun-spiez-castle~architecture~spring~summer.jpg",
-   "t": "Lake Thun Spiez Castle",
-   "w": 3840,
-   "h": 2160,
-   "s": 1226978,
-   "d": 1795571498,
-   "tags": [
-    "architecture",
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/lake-willoughby--king-of-hearts~fall.jpg",
    "t": "Lake Willoughby",
    "w": 3840,
@@ -17724,40 +16239,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/larches-lake-sunburst~fall.jpg",
-   "t": "Larches Lake Sunburst",
-   "w": 3840,
-   "h": 2160,
-   "s": 1818080,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/lauterbrunnen-valley~spring~summer.jpg",
-   "t": "Lauterbrunnen Valley",
-   "w": 3840,
-   "h": 2160,
-   "s": 3124595,
-   "d": 1795545692,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/layered-ridges-golden-haze.jpg",
-   "t": "Layered Ridges Golden Haze",
-   "w": 3840,
-   "h": 2160,
-   "s": 818035,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/lech-de-crespeina-saslonch-cir-chedul-odles-parc-naturel-pue--this-photo-was-tak~summer.jpg",
    "t": "Lech De Crespeina Saslonch Cir Chedul Odles Parc Naturel Pue",
    "w": 1957,
@@ -17781,18 +16262,6 @@
    "tags": [
     "spring",
     "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/lofoten-autumn-lake~fall.jpg",
-   "t": "Lofoten Autumn Lake",
-   "w": 3578,
-   "h": 2013,
-   "s": 2517814,
-   "d": 1795545692,
-   "tags": [
-    "fall"
    ]
   },
   {
@@ -17898,30 +16367,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/maroon-bells-autumn~fall.jpg",
-   "t": "Maroon Bells Autumn",
-   "w": 2160,
-   "h": 1215,
-   "s": 683445,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/maroon-bells-reflection~fall.jpg",
-   "t": "Maroon Bells Reflection",
-   "w": 2560,
-   "h": 1440,
-   "s": 785637,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/matanuska-glacier-mouth--sbork.jpg",
    "t": "Matanuska Glacier Mouth",
    "w": 3206,
@@ -17939,27 +16384,6 @@
    "s": 2710401,
    "d": 1795632572,
    "a": "Ross Fowler",
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/matterhorn-night.jpg",
-   "t": "Matterhorn Night",
-   "w": 2880,
-   "h": 1620,
-   "s": 570850,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/matterhorn-snow~winter.jpg",
-   "t": "Matterhorn Snow",
-   "w": 3840,
-   "h": 2160,
-   "s": 1507100,
-   "d": 1795545692,
    "tags": [
     "winter"
    ]
@@ -17999,15 +16423,6 @@
    "tags": [
     "summer"
    ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/misty-forest-ridges.jpg",
-   "t": "Misty Forest Ridges",
-   "w": 3840,
-   "h": 2160,
-   "s": 542032,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -18054,30 +16469,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/moraine-lake-rocks~summer.jpg",
-   "t": "Moraine Lake Rocks",
-   "w": 3840,
-   "h": 2160,
-   "s": 2436938,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/moraine-lake-sunrise~summer.jpg",
-   "t": "Moraine Lake Sunrise",
-   "w": 2048,
-   "h": 1152,
-   "s": 476305,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/morning-in-langtang--q-lieb-in.jpg",
    "t": "Morning In Langtang",
    "w": 2500,
@@ -18085,31 +16476,6 @@
    "s": 457979,
    "d": 1795632572,
    "a": "Q Lieb In"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/mount-adams-wildflowers~spring~summer.jpg",
-   "t": "Mount Adams Wildflowers",
-   "w": 2048,
-   "h": 1152,
-   "s": 440191,
-   "d": 1795545692,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/mount-assiniboine~summer.jpg",
-   "t": "Mount Assiniboine",
-   "w": 3840,
-   "h": 2160,
-   "s": 1208573,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "mountains",
@@ -18123,33 +16489,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/mount-fuji-purple-dawn.jpg",
-   "t": "Mount Fuji Purple Dawn",
-   "w": 3840,
-   "h": 2160,
-   "s": 533773,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/mount-hood-above-the-mist.jpg",
-   "t": "Mount Hood Above The Mist",
-   "w": 3840,
-   "h": 2160,
-   "s": 861941,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/mount-rainier-blue-ridges.jpg",
-   "t": "Mount Rainier Blue Ridges",
-   "w": 3840,
-   "h": 2160,
-   "s": 864855,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/mount-shasta-lake-siskiyou-sw-view--radomianin~summer.jpg",
    "t": "Mount Shasta Lake Siskiyou Sw View",
    "w": 3840,
@@ -18157,18 +16496,6 @@
    "s": 2938814,
    "d": 1795632572,
    "a": "Radomianin",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/mountain-lake-in-the-taiga~summer.jpg",
-   "t": "Mountain Lake In The Taiga",
-   "w": 3840,
-   "h": 2160,
-   "s": 2962953,
-   "d": 1795632572,
    "tags": [
     "summer"
    ]
@@ -18186,15 +16513,6 @@
     "spring",
     "summer"
    ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/mountain-lake-sunset.jpg",
-   "t": "Mountain Lake Sunset",
-   "w": 2157,
-   "h": 1213,
-   "s": 638883,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -18263,18 +16581,6 @@
    "a": "Kabelleger David Gubler",
    "tags": [
     "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/munku-sardyk~winter.jpg",
-   "t": "Munku Sardyk",
-   "w": 3840,
-   "h": 2160,
-   "s": 1792489,
-   "d": 1795632572,
-   "tags": [
-    "winter"
    ]
   },
   {
@@ -18489,18 +16795,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/peaks-over-cloud-sea~winter.jpg",
-   "t": "Peaks Over Cloud Sea",
-   "w": 3840,
-   "h": 2160,
-   "s": 1151281,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/perito-moreno-glacier-patagonia-argentina--luca-galuzzi.jpg",
    "t": "Perito Moreno Glacier Patagonia Argentina",
    "w": 2000,
@@ -18554,27 +16848,6 @@
    "s": 1998014,
    "d": 1795632572,
    "a": "Maryliflower"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/pine-above-the-clouds.jpg",
-   "t": "Pine Above The Clouds",
-   "w": 2977,
-   "h": 1675,
-   "s": 925817,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/pink-peak-above-clouds~winter.jpg",
-   "t": "Pink Peak Above Clouds",
-   "w": 2000,
-   "h": 1125,
-   "s": 165907,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
   },
   {
    "c": "mountains",
@@ -18658,15 +16931,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/rainier-and-red-peaks.jpg",
-   "t": "Rainier And Red Peaks",
-   "w": 3840,
-   "h": 2160,
-   "s": 2158580,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/rainy-clouds-over-wild-mans-brother-range-canterbury-new-zea--michal-klajban.jpg",
    "t": "Rainy Clouds Over Wild Mans Brother Range Canterbury New Zea",
    "w": 2921,
@@ -18674,18 +16938,6 @@
    "s": 864952,
    "d": 1795632572,
    "a": "Michal Klajban"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/reine-lofoten~summer.jpg",
-   "t": "Reine Lofoten",
-   "w": 3832,
-   "h": 2156,
-   "s": 1626181,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "mountains",
@@ -18852,15 +17104,6 @@
    "tags": [
     "summer"
    ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/sarychev-peak.jpg",
-   "t": "Sarychev Peak",
-   "w": 2818,
-   "h": 1585,
-   "s": 711928,
-   "d": 1795632572
   },
   {
    "c": "mountains",
@@ -19058,18 +17301,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/sierra-alpenglow~winter.jpg",
-   "t": "Sierra Alpenglow",
-   "w": 3840,
-   "h": 2160,
-   "s": 2214930,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/silver-lake-mammoth--king-of-hearts~summer.jpg",
    "t": "Silver Lake Mammoth",
    "w": 3840,
@@ -19132,27 +17363,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/snow-peak-blue-sky~winter.jpg",
-   "t": "Snow Peak Blue Sky",
-   "w": 3840,
-   "h": 2160,
-   "s": 1246563,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowcapped-volcano-meadow.jpg",
-   "t": "Snowcapped Volcano Meadow",
-   "w": 3840,
-   "h": 2160,
-   "s": 1752026,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/snowy-annapurna-range-panorama--ali-sabbagh.jpg",
    "t": "Snowy Annapurna Range Panorama",
    "w": 2604,
@@ -19170,78 +17380,6 @@
    "s": 1135288,
    "d": 1795632572,
    "a": "Ryzhkov Sergey",
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowy-forest-peak~winter.jpg",
-   "t": "Snowy Forest Peak",
-   "w": 3840,
-   "h": 2160,
-   "s": 1730267,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowy-peak-blue-hour~winter.jpg",
-   "t": "Snowy Peak Blue Hour",
-   "w": 3840,
-   "h": 2160,
-   "s": 833801,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowy-peak-frozen-lake~winter.jpg",
-   "t": "Snowy Peak Frozen Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 1598787,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowy-peaks-green-sky~summer.jpg",
-   "t": "Snowy Peaks Green Sky",
-   "w": 3840,
-   "h": 2160,
-   "s": 857212,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowy-range-at-dusk~winter.jpg",
-   "t": "Snowy Range At Dusk",
-   "w": 3000,
-   "h": 1688,
-   "s": 719009,
-   "d": 1795545692,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/snowy-range-twilight~winter.jpg",
-   "t": "Snowy Range Twilight",
-   "w": 3840,
-   "h": 2160,
-   "s": 1204538,
-   "d": 1795545692,
    "tags": [
     "winter"
    ]
@@ -19345,19 +17483,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/swiss-alps-green-valley~spring~summer.jpg",
-   "t": "Swiss Alps Green Valley",
-   "w": 3840,
-   "h": 2160,
-   "s": 1195153,
-   "d": 1795545692,
-   "tags": [
-    "spring",
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/taal-volcano-eruption--michael-angelo-luna.jpg",
    "t": "Taal Volcano Eruption",
    "w": 3840,
@@ -19365,15 +17490,6 @@
    "s": 1639034,
    "d": 1795632572,
    "a": "Michael Angelo Luna"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/taranaki-reflection.jpg",
-   "t": "Taranaki Reflection",
-   "w": 3000,
-   "h": 1688,
-   "s": 532072,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -19439,15 +17555,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/teal-misty-mountains.jpg",
-   "t": "Teal Misty Mountains",
-   "w": 2000,
-   "h": 1125,
-   "s": 313491,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/teide-qtl1--quartl.jpg",
    "t": "Teide Qtl1",
    "w": 2304,
@@ -19455,39 +17562,6 @@
    "s": 1107331,
    "d": 1795632572,
    "a": "Quartl"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/teton-range-blue-lake~summer.jpg",
-   "t": "Teton Range Blue Lake",
-   "w": 3840,
-   "h": 2160,
-   "s": 759726,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/teton-river-summer~summer.jpg",
-   "t": "Teton River Summer",
-   "w": 3840,
-   "h": 2160,
-   "s": 2139631,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/teton-sunset-reflection.jpg",
-   "t": "Teton Sunset Reflection",
-   "w": 3840,
-   "h": 2160,
-   "s": 1072337,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -19517,15 +17591,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/three-volcanoes-elizovskydistrict-russia.jpg",
-   "t": "Three Volcanoes Elizovskydistrict Russia",
-   "w": 3840,
-   "h": 2160,
-   "s": 1802223,
-   "d": 1795632572
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/tolbachik--anton-korablev.jpg",
    "t": "Tolbachik",
    "w": 3129,
@@ -19533,24 +17598,6 @@
    "s": 1312697,
    "d": 1795632572,
    "a": "Anton Korablev"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/torres-del-paine-lagoon.jpg",
-   "t": "Torres Del Paine Lagoon",
-   "w": 3840,
-   "h": 2160,
-   "s": 1635009,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/torres-del-paine-pink-clouds.jpg",
-   "t": "Torres Del Paine Pink Clouds",
-   "w": 2003,
-   "h": 1127,
-   "s": 605382,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -19597,15 +17644,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/twin-peaks-sea-of-clouds.jpg",
-   "t": "Twin Peaks Sea Of Clouds",
-   "w": 3840,
-   "h": 2160,
-   "s": 331014,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/ulvikfjordmountainspanorama--aqwis.jpg",
    "t": "Ulvikfjordmountainspanorama",
    "w": 2133,
@@ -19643,18 +17681,6 @@
    "s": 2670552,
    "d": 1795632572,
    "a": "Giles Laurent"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/valley-of-ten-peaks~summer.jpg",
-   "t": "Valley Of Ten Peaks",
-   "w": 3840,
-   "h": 2160,
-   "s": 1208638,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "mountains",
@@ -19703,15 +17729,6 @@
    "s": 2004039,
    "d": 1795632572,
    "a": "Ilya Varlamov"
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/vestrahorn-iceland.jpg",
-   "t": "Vestrahorn Iceland",
-   "w": 2000,
-   "h": 1125,
-   "s": 500275,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -19880,18 +17897,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/volcano-and-jungle~summer.jpg",
-   "t": "Volcano And Jungle",
-   "w": 3840,
-   "h": 2160,
-   "s": 2368749,
-   "d": 1795545692,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/volcano-eruption-of-litli-hrutur-in-iceland-in-phot--giles-laurent.jpg",
    "t": "Volcano Eruption Of Litli Hrutur In Iceland In Phot",
    "w": 3041,
@@ -19934,18 +17939,6 @@
    "a": "Jorg Braukmann",
    "tags": [
     "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/watzmann-winter-chapel~winter.jpg",
-   "t": "Watzmann Winter Chapel",
-   "w": 3840,
-   "h": 2160,
-   "s": 2707576,
-   "d": 1795545692,
-   "tags": [
-    "winter"
    ]
   },
   {
@@ -20002,15 +17995,6 @@
   },
   {
    "c": "mountains",
-   "f": "wallpapers/mountains/windswept-snow-peak.jpg",
-   "t": "Windswept Snow Peak",
-   "w": 2700,
-   "h": 1519,
-   "s": 546030,
-   "d": 1795632572
-  },
-  {
-   "c": "mountains",
    "f": "wallpapers/mountains/winter-in-tatry-mountains-poland--radek-kucharski~winter.jpg",
    "t": "Winter In Tatry Mountains Poland",
    "w": 3840,
@@ -20057,36 +18041,6 @@
    "tags": [
     "summer"
    ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/yosemite-misty-valley.jpg",
-   "t": "Yosemite Misty Valley",
-   "w": 3840,
-   "h": 2160,
-   "s": 1722490,
-   "d": 1795545692
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/yosemite-tunnel-view~fall.jpg",
-   "t": "Yosemite Tunnel View",
-   "w": 3840,
-   "h": 2160,
-   "s": 2318383,
-   "d": 1795545692,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "mountains",
-   "f": "wallpapers/mountains/yosemite-valley-light.jpg",
-   "t": "Yosemite Valley Light",
-   "w": 3840,
-   "h": 2160,
-   "s": 1494915,
-   "d": 1795545692
   },
   {
    "c": "mountains",
@@ -20216,18 +18170,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/azure-window-malta~summer.jpg",
-   "t": "Azure Window Malta",
-   "w": 2730,
-   "h": 1536,
-   "s": 1733454,
-   "d": 1795545705,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/baltic-sea-view-from-schmiedeberg-hill-in-rerik--radomianin~summer.jpg",
    "t": "Baltic Sea View From Schmiedeberg Hill In Rerik",
    "w": 3840,
@@ -20297,18 +18239,6 @@
    "s": 1200746,
    "d": 1795632479,
    "a": "Radomianin",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/berry-head-aerial~summer.jpg",
-   "t": "Berry Head Aerial",
-   "w": 3840,
-   "h": 2160,
-   "s": 2421319,
-   "d": 1795545705,
    "tags": [
     "summer"
    ]
@@ -20420,18 +18350,6 @@
    "s": 2475844,
    "d": 1795632479,
    "a": "Christian Ferrer"
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/broadsands-beach-huts~summer.jpg",
-   "t": "Broadsands Beach Huts",
-   "w": 1920,
-   "h": 1080,
-   "s": 580383,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "sea",
@@ -20560,18 +18478,6 @@
    "s": 2329781,
    "d": 1795632479,
    "a": "Diego Delso",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/catalina-island~summer.jpg",
-   "t": "Catalina Island",
-   "w": 3840,
-   "h": 2160,
-   "s": 1978989,
-   "d": 1795545705,
    "tags": [
     "summer"
    ]
@@ -20768,30 +18674,6 @@
    "s": 3387765,
    "d": 1795632479,
    "a": "Ximonic",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/drangarnir-sea-arch~summer.jpg",
-   "t": "Drangarnir Sea Arch",
-   "w": 3840,
-   "h": 2160,
-   "s": 1374605,
-   "d": 1795545705,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/driftwood-beach-sunset~summer.jpg",
-   "t": "Driftwood Beach Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1097361,
-   "d": 1795545715,
    "tags": [
     "summer"
    ]
@@ -21025,18 +18907,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/fiery-sunset-over-the-bay~summer.jpg",
-   "t": "Fiery Sunset Over The Bay",
-   "w": 3840,
-   "h": 2160,
-   "s": 1560021,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/flysch-coast-between-deba-and-zumaia--jorg-braukmann~summer.jpg",
    "t": "Flysch Coast Between Deba And Zumaia",
    "w": 3588,
@@ -21145,30 +19015,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/grassy-cliff-coast~summer.jpg",
-   "t": "Grassy Cliff Coast",
-   "w": 3840,
-   "h": 2160,
-   "s": 1718811,
-   "d": 1795545705,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/green-sea-cliffs~summer.jpg",
-   "t": "Green Sea Cliffs",
-   "w": 2000,
-   "h": 1125,
-   "s": 388412,
-   "d": 1795545705,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/gronskar--arild-vagen~summer.jpg",
    "t": "Gronskar",
    "w": 3519,
@@ -21189,18 +19035,6 @@
    "s": 2002277,
    "d": 1795632479,
    "a": "Kabelleger David Gubler",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/ha-long-bay~summer.jpg",
-   "t": "Ha Long Bay",
-   "w": 3840,
-   "h": 2160,
-   "s": 1372123,
-   "d": 1795545705,
    "tags": [
     "summer"
    ]
@@ -21253,18 +19087,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/haystack-rock-cannon-beach~summer.jpg",
-   "t": "Haystack Rock Cannon Beach",
-   "w": 3840,
-   "h": 2160,
-   "s": 1370793,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/honeymoon-bay-sunset--jj-harrison.jpg",
    "t": "Honeymoon Bay Sunset",
    "w": 1953,
@@ -21272,18 +19094,6 @@
    "s": 683649,
    "d": 1795632479,
    "a": "Jj Harrison"
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/ice-cliff-sunset~winter.jpg",
-   "t": "Ice Cliff Sunset",
-   "w": 2000,
-   "h": 1125,
-   "s": 255202,
-   "d": 1795545705,
-   "tags": [
-    "winter"
-   ]
   },
   {
    "c": "sea",
@@ -21428,18 +19238,6 @@
    "s": 1419579,
    "d": 1795632479,
    "a": "Wilfredor",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/jungle-cove-aerial~summer.jpg",
-   "t": "Jungle Cove Aerial",
-   "w": 3840,
-   "h": 2160,
-   "s": 2644844,
-   "d": 1795545715,
    "tags": [
     "summer"
    ]
@@ -21698,18 +19496,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/lighthouse-causeway-sunset~summer.jpg",
-   "t": "Lighthouse Causeway Sunset",
-   "w": 2560,
-   "h": 1440,
-   "s": 331305,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/lighthouse-in-a-snowstorm--ted-ns~winter.jpg",
    "t": "Lighthouse In A Snowstorm",
    "w": 3840,
@@ -21720,15 +19506,6 @@
    "tags": [
     "winter"
    ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/lighthouse-in-chania-crete-greece.jpg",
-   "t": "Lighthouse In Chania Crete Greece",
-   "w": 3840,
-   "h": 2160,
-   "s": 2216271,
-   "d": 1795632479
   },
   {
    "c": "sea",
@@ -21791,18 +19568,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/lofoten-rock-pools~winter.jpg",
-   "t": "Lofoten Rock Pools",
-   "w": 3840,
-   "h": 2160,
-   "s": 2577882,
-   "d": 1795545705,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/lonely-house-on-the-coast-near-eii-faroe-islands--sanshiro-kubota.jpg",
    "t": "Lonely House On The Coast Near Eii Faroe Islands",
    "w": 3840,
@@ -21810,18 +19575,6 @@
    "s": 2136474,
    "d": 1795632479,
    "a": "Sanshiro Kubota"
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/long-sandy-beach-aerial~summer.jpg",
-   "t": "Long Sandy Beach Aerial",
-   "w": 1920,
-   "h": 1080,
-   "s": 389174,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "sea",
@@ -21845,18 +19598,6 @@
    "s": 2419852,
    "d": 1795632479,
    "a": "Superbass",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/madeira-cliffs~summer.jpg",
-   "t": "Madeira Cliffs",
-   "w": 3840,
-   "h": 2160,
-   "s": 1656546,
-   "d": 1795545705,
    "tags": [
     "summer"
    ]
@@ -22052,18 +19793,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/na-pali-coast-hawaii~summer.jpg",
-   "t": "Na Pali Coast Hawaii",
-   "w": 2560,
-   "h": 1440,
-   "s": 701894,
-   "d": 1795545705,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/nazare--alvesgaspar~summer.jpg",
    "t": "Nazare",
    "w": 2540,
@@ -22205,18 +19934,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/paignton-pier-aerial~summer.jpg",
-   "t": "Paignton Pier Aerial",
-   "w": 2000,
-   "h": 1125,
-   "s": 425692,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/painted-cliffs--jj-harrison~summer.jpg",
    "t": "Painted Cliffs",
    "w": 1932,
@@ -22237,30 +19954,6 @@
    "s": 1604486,
    "d": 1795632479,
    "a": "Ivar Leidus"
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/palm-silhouettes-at-dusk~summer.jpg",
-   "t": "Palm Silhouettes At Dusk",
-   "w": 3840,
-   "h": 2160,
-   "s": 1452664,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/palm-sunset-lagoon~summer.jpg",
-   "t": "Palm Sunset Lagoon",
-   "w": 3000,
-   "h": 1688,
-   "s": 854615,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
   },
   {
    "c": "sea",
@@ -22333,30 +20026,6 @@
    "s": 1895404,
    "d": 1795632479,
    "a": "Dietmar Rabich",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/pfeiffer-beach-arch~summer.jpg",
-   "t": "Pfeiffer Beach Arch",
-   "w": 3840,
-   "h": 2160,
-   "s": 1659399,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/pfeiffer-keyhole-glow~summer.jpg",
-   "t": "Pfeiffer Keyhole Glow",
-   "w": 3840,
-   "h": 2160,
-   "s": 2066442,
-   "d": 1795545715,
    "tags": [
     "summer"
    ]
@@ -22664,30 +20333,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/rocky-cove-aerial~summer.jpg",
-   "t": "Rocky Cove Aerial",
-   "w": 2048,
-   "h": 1152,
-   "s": 800118,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/rocky-surf-aerial~summer.jpg",
-   "t": "Rocky Surf Aerial",
-   "w": 3840,
-   "h": 2160,
-   "s": 3216011,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/rubha-nan-gall-lighthouse-and-mv-clansman-ferry--colin~summer.jpg",
    "t": "Rubha Nan Gall Lighthouse And Mv Clansman Ferry",
    "w": 3840,
@@ -22708,18 +20353,6 @@
    "s": 1153772,
    "d": 1795632479,
    "a": "Alchemist Hp",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/sandstone-rock-pools~summer.jpg",
-   "t": "Sandstone Rock Pools",
-   "w": 3840,
-   "h": 2160,
-   "s": 995065,
-   "d": 1795545705,
    "tags": [
     "summer"
    ]
@@ -22795,18 +20428,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/sea-cave-sunset~summer.jpg",
-   "t": "Sea Cave Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1965898,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/sea-caves-cape-greco-2--kallerna.jpg",
    "t": "Sea Caves Cape Greco",
    "w": 3840,
@@ -22824,18 +20445,6 @@
    "s": 2831969,
    "d": 1795632479,
    "a": "Kallerna",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/sea-stacks-coastline~summer.jpg",
-   "t": "Sea Stacks Coastline",
-   "w": 3840,
-   "h": 2160,
-   "s": 1212477,
-   "d": 1795545705,
    "tags": [
     "summer"
    ]
@@ -23000,15 +20609,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/stormy-coastal-sunset.jpg",
-   "t": "Stormy Coastal Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 1577813,
-   "d": 1795545705
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/strandkorb-bei-sonnenaufgang--ansgar-koreng~summer.jpg",
    "t": "Strandkorb Bei Sonnenaufgang",
    "w": 3840,
@@ -23124,18 +20724,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/sunset-waves-on-the-shore~summer.jpg",
-   "t": "Sunset Waves On The Shore",
-   "w": 3840,
-   "h": 2160,
-   "s": 1347498,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/sydney-coast-australian-fur-seals--dietmar-rabich.jpg",
    "t": "Sydney Coast Australian Fur Seals",
    "w": 3840,
@@ -23208,30 +20796,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/tofino-coast-aerial~fall.jpg",
-   "t": "Tofino Coast Aerial",
-   "w": 2500,
-   "h": 1406,
-   "s": 1202232,
-   "d": 1795545715,
-   "tags": [
-    "fall"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/torbay-coast-aerial~summer.jpg",
-   "t": "Torbay Coast Aerial",
-   "w": 1920,
-   "h": 1080,
-   "s": 525182,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/torre-de-san-saturnino-cambados-pontevedra-espana--diego-delso~summer.jpg",
    "t": "Torre De San Saturnino Cambados Pontevedra Espana",
    "w": 3495,
@@ -23255,18 +20819,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/tropical-sunset-surf~summer.jpg",
-   "t": "Tropical Sunset Surf",
-   "w": 2560,
-   "h": 1440,
-   "s": 694955,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/tsitsikamma-national-park-kanus-an-der-kuste--dietmar-rabich.jpg",
    "t": "Tsitsikamma National Park Kanus An Der Kuste",
    "w": 3840,
@@ -23284,30 +20836,6 @@
    "s": 1990512,
    "d": 1795632479,
    "a": "Martin Falbisoner",
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/turquoise-beach~summer.jpg",
-   "t": "Turquoise Beach",
-   "w": 2880,
-   "h": 1620,
-   "s": 1016744,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/turquoise-shoreline-aerial~summer.jpg",
-   "t": "Turquoise Shoreline Aerial",
-   "w": 3472,
-   "h": 1953,
-   "s": 1111175,
-   "d": 1795545715,
    "tags": [
     "summer"
    ]
@@ -23403,18 +20931,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/waves-from-above~summer.jpg",
-   "t": "Waves From Above",
-   "w": 2048,
-   "h": 1152,
-   "s": 491770,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/waves-of-luputhana-11--thomas-fuhrmann.jpg",
    "t": "Waves Of Luputhana",
    "w": 3840,
@@ -23464,18 +20980,6 @@
   },
   {
    "c": "sea",
-   "f": "wallpapers/sea/white-sand-palms-aerial~summer.jpg",
-   "t": "White Sand Palms Aerial",
-   "w": 2990,
-   "h": 1682,
-   "s": 1531088,
-   "d": 1795545715,
-   "tags": [
-    "summer"
-   ]
-  },
-  {
-   "c": "sea",
    "f": "wallpapers/sea/wierum--dominicus-johannes-bergsma.jpg",
    "t": "Wierum",
    "w": 3840,
@@ -23483,19 +20987,6 @@
    "s": 2503280,
    "d": 1795632479,
    "a": "Dominicus Johannes Bergsma"
-  },
-  {
-   "c": "sea",
-   "f": "wallpapers/sea/wildflower-coast-sunset~spring~summer.jpg",
-   "t": "Wildflower Coast Sunset",
-   "w": 2048,
-   "h": 1152,
-   "s": 488580,
-   "d": 1795545715,
-   "tags": [
-    "spring",
-    "summer"
-   ]
   },
   {
    "c": "sea",
@@ -23509,33 +21000,6 @@
    "tags": [
     "summer"
    ]
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/a-bright-airglow-blankets-earth-s-horizon-as-the-milky-way.jpg",
-   "t": "A Bright Airglow Blankets Earth S Horizon As The Milky Way",
-   "w": 3840,
-   "h": 2160,
-   "s": 3364521,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/a-bright-green-aurora-australis-streams-above-earth-s-horizo.jpg",
-   "t": "A Bright Green Aurora Australis Streams Above Earth S Horizo",
-   "w": 3840,
-   "h": 2160,
-   "s": 1927933,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/a-bright-orange-sunburst-illuminates-earth-s-atmosphere-duri.jpg",
-   "t": "A Bright Orange Sunburst Illuminates Earth S Atmosphere Duri",
-   "w": 3840,
-   "h": 2160,
-   "s": 274636,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -23619,24 +21083,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/a-red-and-green-aurora-shimmers-brightly-above-ontario-canad.jpg",
-   "t": "A Red And Green Aurora Shimmers Brightly Above Ontario Canad",
-   "w": 3840,
-   "h": 2160,
-   "s": 1379213,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/a-southeast-asian-sunrise-casts-long-shadows-behind-clouds.jpg",
-   "t": "A Southeast Asian Sunrise Casts Long Shadows Behind Clouds",
-   "w": 3835,
-   "h": 2157,
-   "s": 2766610,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/a-spiral-in-the-air-pump--esa-hubble.jpg",
    "t": "A Spiral In The Air Pump",
    "w": 3623,
@@ -23697,15 +21143,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/a-vivid-red-and-green-aurora-crowns-earths-horizon.jpg",
-   "t": "A Vivid Red And Green Aurora Crowns Earths Horizon",
-   "w": 3840,
-   "h": 2160,
-   "s": 3446514,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/a-wanderer-dancing-the-dance-of-stars-and-space--esa-hubble.jpg",
    "t": "A Wanderer Dancing The Dance Of Stars And Space",
    "w": 3840,
@@ -23726,15 +21163,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/a-wispy-aurora-australis-arcs-across-the-indian-ocean-benaet.jpg",
-   "t": "A Wispy Aurora Australis Arcs Across The Indian Ocean Benaet",
-   "w": 3840,
-   "h": 2160,
-   "s": 2641004,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/a-wispy-aurora-caps-earth-s-horizon-as-an-orbital-sunrise-il--zena-cardman.jpg",
    "t": "A Wispy Aurora Caps Earth S Horizon As An Orbital Sunrise Il",
    "w": 3840,
@@ -23745,15 +21173,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/a-yellow-green-airglow-crowns-the-horizon-beneath-a-starry.jpg",
-   "t": "A Yellow Green Airglow Crowns The Horizon Beneath A Starry",
-   "w": 3840,
-   "h": 2160,
-   "s": 3379079,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/a-youthful-cluster--esa-hubble.jpg",
    "t": "A Youthful Cluster",
    "w": 3840,
@@ -23761,60 +21180,6 @@
    "s": 2576536,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/an-atmospheric-glow-crowns-earth-s-horizon-as-an-aurora-stre.jpg",
-   "t": "An Atmospheric Glow Crowns Earth S Horizon As An Aurora Stre",
-   "w": 3840,
-   "h": 2160,
-   "s": 638919,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/an-aurora-shimmers-and-dances-above-the-city-lights-of-canad.jpg",
-   "t": "An Aurora Shimmers And Dances Above The City Lights Of Canad",
-   "w": 3840,
-   "h": 2160,
-   "s": 2207109,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/an-aurora-streams-above-earths-atmospheric-glow.jpg",
-   "t": "An Aurora Streams Above Earths Atmospheric Glow",
-   "w": 3840,
-   "h": 2160,
-   "s": 2974966,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/an-orbital-sunrise-bursts-above-earth-s-horizon.jpg",
-   "t": "An Orbital Sunrise Bursts Above Earth S Horizon",
-   "w": 3835,
-   "h": 2157,
-   "s": 2631672,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/an-orbital-sunrise-colorfully-illuminates-the-earth-s-atmosp.jpg",
-   "t": "An Orbital Sunrise Colorfully Illuminates The Earth S Atmosp",
-   "w": 3835,
-   "h": 2157,
-   "s": 339992,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/an-orbital-sunrise-illuminates-earth-s-atmosphere-and-cloud.jpg",
-   "t": "An Orbital Sunrise Illuminates Earth S Atmosphere And Cloud",
-   "w": 3835,
-   "h": 2157,
-   "s": 439250,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -23888,51 +21253,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/aurora-australis-as-seen-from-sts-62.jpg",
-   "t": "Aurora Australis As Seen From Sts",
-   "w": 3840,
-   "h": 2160,
-   "s": 969246,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/aurora-australis-red-crown.jpg",
-   "t": "Aurora Australis Red Crown",
-   "w": 3840,
-   "h": 2160,
-   "s": 1422516,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/aurora-australis-sinuous-loop.jpg",
-   "t": "Aurora Australis Sinuous Loop",
-   "w": 3840,
-   "h": 2160,
-   "s": 1818429,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/aurora-australis-spiked-and-sinuous-red-and-green-airglow.jpg",
-   "t": "Aurora Australis Spiked And Sinuous Red And Green Airglow",
-   "w": 3840,
-   "h": 2160,
-   "s": 1327437,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/aurora-australis-spiked-sinuous-green-airglow.jpg",
-   "t": "Aurora Australis Spiked Sinuous Green Airglow",
-   "w": 3840,
-   "h": 2160,
-   "s": 1725326,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/aurora-borealis-and-city-lights-on-the-horizon-taken--mike-fossum.jpg",
    "t": "Aurora Borealis And City Lights On The Horizon Taken",
    "w": 3840,
@@ -23940,15 +21260,6 @@
    "s": 1740143,
    "d": 1795630477,
    "a": "Mike Fossum"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/aurora-over-earth-limb.jpg",
-   "t": "Aurora Over Earth Limb",
-   "w": 3840,
-   "h": 2160,
-   "s": 1468620,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -23972,15 +21283,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/bioluminescent-bay-milky-way.jpg",
-   "t": "Bioluminescent Bay Milky Way",
-   "w": 3840,
-   "h": 2160,
-   "s": 1285180,
-   "d": 1795554011
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/blinding-saturn--nasa-jpl-space-science-institute.jpg",
    "t": "Blinding Saturn",
    "w": 3840,
@@ -23998,24 +21300,6 @@
    "s": 789597,
    "d": 1795630477,
    "a": "Nasa Sara Lowthian Hanna"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/blood-moon.jpg",
-   "t": "Blood Moon",
-   "w": 3840,
-   "h": 2160,
-   "s": 758841,
-   "d": 1795554011
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/cairo-and-alexandria-egypt-at-night.jpg",
-   "t": "Cairo And Alexandria Egypt At Night",
-   "w": 3840,
-   "h": 2160,
-   "s": 1992014,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -24049,15 +21333,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/carina-nebula-detail.jpg",
-   "t": "Carina Nebula Detail",
-   "w": 3282,
-   "h": 1846,
-   "s": 810475,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/catalogues-galore--esa-hubble.jpg",
    "t": "Catalogues Galore",
    "w": 3231,
@@ -24078,33 +21353,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/city-lights-dot-the-canadian-landscape-underneath-an-aurora.jpg",
-   "t": "City Lights Dot The Canadian Landscape Underneath An Aurora",
-   "w": 3840,
-   "h": 2160,
-   "s": 2117700,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/city-lights-from-the-midwestern-united-states-to-the-east-co.jpg",
-   "t": "City Lights From The Midwestern United States To The East Co",
-   "w": 3840,
-   "h": 2160,
-   "s": 1373108,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/city-lights-of-the-united-states.jpg",
-   "t": "City Lights Of The United States",
-   "w": 3840,
-   "h": 2160,
-   "s": 1861571,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/clouds-stack-up-in-jupiter-s-north-equatorial-belt--image-data-nasa-jpl-caltech-swri-msss-image-processing-brian.jpg",
    "t": "Clouds Stack Up In Jupiter S North Equatorial Belt",
    "w": 3508,
@@ -24112,15 +21360,6 @@
    "s": 733338,
    "d": 1795630477,
    "a": "Image Data Nasa Jpl Caltech Swri Msss Image Processing Brian"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/clouds-swirl-over-the-gulf-of-alaska-and-underneath-the-auro.jpg",
-   "t": "Clouds Swirl Over The Gulf Of Alaska And Underneath The Auro",
-   "w": 3840,
-   "h": 2160,
-   "s": 2498708,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -24161,24 +21400,6 @@
    "s": 1719730,
    "d": 1795630477,
    "a": "Don Pettit"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/comet-lemmon-is-visible-approximately-55-4-million-miles-fro.jpg",
-   "t": "Comet Lemmon Is Visible Approximately 55 4 Million Miles Fro",
-   "w": 3840,
-   "h": 2160,
-   "s": 2495085,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/comet-swan-appears-above-earths-yellow-green-airglow-just-be.jpg",
-   "t": "Comet Swan Appears Above Earths Yellow Green Airglow Just Be",
-   "w": 3840,
-   "h": 2160,
-   "s": 2970889,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -24339,15 +21560,6 @@
    "s": 1291993,
    "d": 1795632465,
    "a": "Expedition 35 Crew Image"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/earth-between-light-and-shadow.jpg",
-   "t": "Earth Between Light And Shadow",
-   "w": 3840,
-   "h": 2160,
-   "s": 445716,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -24791,15 +22003,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/earth-views-and-an-illuminated-earth-limb.jpg",
-   "t": "Earth Views And An Illuminated Earth Limb",
-   "w": 3840,
-   "h": 2160,
-   "s": 561481,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/earthset--nasa.jpg",
    "t": "Earthset",
    "w": 3840,
@@ -24807,24 +22010,6 @@
    "s": 563236,
    "d": 1795632465,
    "a": "Nasa"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/eclipse-over-the-sea.jpg",
-   "t": "Eclipse Over The Sea",
-   "w": 3276,
-   "h": 1843,
-   "s": 372884,
-   "d": 1795554011
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/elephant-trunk-nebula.jpg",
-   "t": "Elephant Trunk Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1668559,
-   "d": 1795545715
   },
   {
    "c": "space",
@@ -24895,15 +22080,6 @@
    "s": 1815839,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/faint-nebula.jpg",
-   "t": "Faint Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 629995,
-   "d": 1795554011
   },
   {
    "c": "space",
@@ -25147,15 +22323,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/heart-nebula.jpg",
-   "t": "Heart Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1521475,
-   "d": 1795545715
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/helix-nebula-hst-ctio-image--esa-hubble.jpg",
    "t": "Helix Nebula Hst Ctio Image",
    "w": 3840,
@@ -25186,15 +22353,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/hubble-captures-spectacular-landscape-in-the-carina-nebula.jpg",
-   "t": "Hubble Captures Spectacular Landscape In The Carina Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1533168,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/hubble-celebrates-its-31st-anniversary-with-a-magnificent-vi--esa-hubble.jpg",
    "t": "Hubble Celebrates Its 31st Anniversary With A Magnificent Vi",
    "w": 3687,
@@ -25202,15 +22360,6 @@
    "s": 546524,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/hubble-discovery-of-runaway-star-yields-clues-to-breakup.jpg",
-   "t": "Hubble Discovery Of Runaway Star Yields Clues To Breakup",
-   "w": 3840,
-   "h": 2160,
-   "s": 583111,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -25224,15 +22373,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/hubble-monitors-supernova-in-nearby-galaxy-m82.jpg",
-   "t": "Hubble Monitors Supernova In Nearby Galaxy M82",
-   "w": 3840,
-   "h": 2160,
-   "s": 2406385,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/hubble-mosaic-of-the-majestic-sombrero-galaxy--esa-hubble.jpg",
    "t": "Hubble Mosaic Of The Majestic Sombrero Galaxy",
    "w": 3826,
@@ -25240,15 +22380,6 @@
    "s": 1407486,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/hubble-peers-into-the-storm.jpg",
-   "t": "Hubble Peers Into The Storm",
-   "w": 3840,
-   "h": 2160,
-   "s": 2511754,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -25262,24 +22393,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/hubble-reveals-heart-of-lagoon-nebula.jpg",
-   "t": "Hubble Reveals Heart Of Lagoon Nebula",
-   "w": 3490,
-   "h": 1963,
-   "s": 1030038,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/hubble-s-megamaser-galaxy.jpg",
-   "t": "Hubble S Megamaser Galaxy",
-   "w": 3766,
-   "h": 2118,
-   "s": 1390964,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/hubble-sees-double-in-m99--esa-hubble.jpg",
    "t": "Hubble Sees Double In M99",
    "w": 3506,
@@ -25287,15 +22400,6 @@
    "s": 1966243,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/hubble-sees-spiral-bridge-of-young-stars-between-two-ancient.jpg",
-   "t": "Hubble Sees Spiral Bridge Of Young Stars Between Two Ancient",
-   "w": 3840,
-   "h": 2160,
-   "s": 2545380,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -25399,15 +22503,6 @@
    "s": 3254826,
    "d": 1795632465,
    "a": "Martin Mark"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/india-pakistan-border-at-night.jpg",
-   "t": "India Pakistan Border At Night",
-   "w": 3840,
-   "h": 2160,
-   "s": 2696567,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -25571,15 +22666,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/lightning-illuminates-the-clouds-during-a-storm-off-the-coas-2.jpg",
-   "t": "Lightning Illuminates The Clouds During A Storm Off The Coas",
-   "w": 3840,
-   "h": 2160,
-   "s": 817276,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/little-dumbbell-nebula--esa-hubble.jpg",
    "t": "Little Dumbbell Nebula",
    "w": 3840,
@@ -25667,15 +22753,6 @@
    "s": 528638,
    "d": 1795630477,
    "a": "Alex Gerst"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/moon-close-up.jpg",
-   "t": "Moon Close Up",
-   "w": 3840,
-   "h": 2160,
-   "s": 907446,
-   "d": 1795554011
   },
   {
    "c": "space",
@@ -25869,15 +22946,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/night-earth-observation.jpg",
-   "t": "Night Earth Observation",
-   "w": 3840,
-   "h": 2160,
-   "s": 1120754,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/night-earth-observations-during-expedition-69--sultan-alneyadi.jpg",
    "t": "Night Earth Observations During Expedition",
    "w": 3840,
@@ -25898,61 +22966,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/night-image-of-new-york-city-as-seen-from-sts-59-endeavour.jpg",
-   "t": "Night Image Of New York City As Seen From Sts 59 Endeavour",
-   "w": 3840,
-   "h": 2160,
-   "s": 824874,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/night-lights-along-the-mediterranean-sea.jpg",
-   "t": "Night Lights Along The Mediterranean Sea",
-   "w": 3840,
-   "h": 2160,
-   "s": 1433516,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/nighttime-view-of-moscow-russia-before-sunrise.jpg",
-   "t": "Nighttime View Of Moscow Russia Before Sunrise",
-   "w": 3840,
-   "h": 2160,
-   "s": 1999122,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/orientale-basin-along-the-moons-limb.jpg",
-   "t": "Orientale Basin Along The Moons Limb",
-   "w": 3840,
-   "h": 2160,
-   "s": 1235642,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/orion-and-horsehead.jpg",
-   "t": "Orion And Horsehead",
-   "w": 3840,
-   "h": 2160,
-   "s": 717349,
-   "d": 1795545715
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/orion-nebula--dimitri-ds-media.jpg",
-   "t": "Orion Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1336298,
-   "d": 1795545715,
-   "a": "Dimitri Ds Media"
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/orion-nebula-in-nircam-long-wavelength-channel--nasa-esa-csa-science-leads-and-i.jpg",
    "t": "Orion Nebula In Nircam Long Wavelength Channel",
    "w": 3840,
@@ -25960,15 +22973,6 @@
    "s": 771778,
    "d": 1795632465,
    "a": "Nasa Esa Csa Science Leads And I"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/orion-nebula-tall.jpg",
-   "t": "Orion Nebula Tall",
-   "w": 3528,
-   "h": 1985,
-   "s": 874231,
-   "d": 1795554011
   },
   {
    "c": "space",
@@ -26052,15 +23056,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/pinwheel-galaxy.jpg",
-   "t": "Pinwheel Galaxy",
-   "w": 3840,
-   "h": 2160,
-   "s": 812072,
-   "d": 1795545715
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/ready-for-its-closeup-macs-j1149--esa-webb.jpg",
    "t": "Ready For Its Closeup Macs J1149",
    "w": 3562,
@@ -26068,15 +23063,6 @@
    "s": 1735775,
    "d": 1795637039,
    "a": "Esa Webb"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/red-nebula.jpg",
-   "t": "Red Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1846844,
-   "d": 1795554011
   },
   {
    "c": "space",
@@ -26120,15 +23106,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/serene-image-of-the-moon-glinting-off-the-southern-pacific.jpg",
-   "t": "Serene Image Of The Moon Glinting Off The Southern Pacific",
-   "w": 3840,
-   "h": 2160,
-   "s": 3067471,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/serpens-nebula--esa-webb.jpg",
    "t": "Serpens Nebula",
    "w": 3840,
@@ -26159,18 +23136,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/snow-cabin-milky-way~winter.jpg",
-   "t": "Snow Cabin Milky Way",
-   "w": 3840,
-   "h": 2160,
-   "s": 2913981,
-   "d": 1795554011,
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/solar-eclipse--nasa-kim-shiflett-ksc.jpg",
    "t": "Solar Eclipse",
    "w": 3840,
@@ -26188,15 +23153,6 @@
    "s": 455930,
    "d": 1795630477,
    "a": "Nasa"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/solar-eclipse-from-nasa-goddard.jpg",
-   "t": "Solar Eclipse From Nasa Goddard",
-   "w": 3407,
-   "h": 1916,
-   "s": 56098,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26227,15 +23183,6 @@
    "s": 1345217,
    "d": 1795630477,
    "a": "Nasa Jpl Caltech Ucla"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/soul-nebula.jpg",
-   "t": "Soul Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1619546,
-   "d": 1795545715
   },
   {
    "c": "space",
@@ -26286,15 +23233,6 @@
    "s": 2642543,
    "d": 1795637039,
    "a": "Esa Webb"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/star-trails-glitter-above-earth-s-atmosphere.jpg",
-   "t": "Star Trails Glitter Above Earth S Atmosphere",
-   "w": 3840,
-   "h": 2160,
-   "s": 2255806,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26358,15 +23296,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/stars-glitter-above-aurora-in-earth-s-atmosphere.jpg",
-   "t": "Stars Glitter Above Aurora In Earth S Atmosphere",
-   "w": 3840,
-   "h": 2160,
-   "s": 2084301,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/stellar-fireworks-are-ablaze-in-galaxy-ngc--esa-hubble.jpg",
    "t": "Stellar Fireworks Are Ablaze In Galaxy Ngc",
    "w": 3840,
@@ -26387,15 +23316,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/streaks-of-city-lights-star-trails-an-aurora-and-earth-s-atm-2.jpg",
-   "t": "Streaks Of City Lights Star Trails An Aurora And Earth S Atm",
-   "w": 3840,
-   "h": 2160,
-   "s": 381484,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/sts-135-final-flyaround-of-iss-1--nasa.jpg",
    "t": "Sts 135 Final Flyaround Of Iss",
    "w": 3840,
@@ -26406,60 +23326,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/sts-34-earth-observations.jpg",
-   "t": "Sts 34 Earth Observations",
-   "w": 3840,
-   "h": 2160,
-   "s": 2350475,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sts-36-earth-observation-of-sun-beaming-off-cloud-covered-oc.jpg",
-   "t": "Sts 36 Earth Observation Of Sun Beaming Off Cloud Covered Oc",
-   "w": 3840,
-   "h": 2160,
-   "s": 1597808,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sts-36-night-earth-observation-of-new-york-city-new-york.jpg",
-   "t": "Sts 36 Night Earth Observation Of New York City New York",
-   "w": 3840,
-   "h": 2160,
-   "s": 2107735,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sts-43-earth-observation-of-a-colorful-sunrise.jpg",
-   "t": "Sts 43 Earth Observation Of A Colorful Sunrise",
-   "w": 3672,
-   "h": 2066,
-   "s": 781559,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sts-47-view-of-the-aurora-australis.jpg",
-   "t": "Sts 47 View Of The Aurora Australis",
-   "w": 3840,
-   "h": 2160,
-   "s": 1835169,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sunrise-above-earth-s-horizon-begins-illuminating-a-cloudy.jpg",
-   "t": "Sunrise Above Earth S Horizon Begins Illuminating A Cloudy",
-   "w": 3835,
-   "h": 2157,
-   "s": 671870,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/sunrise-at-kennedy-space-center--nasa-ben-smegelsky.jpg",
    "t": "Sunrise At Kennedy Space Center",
    "w": 3840,
@@ -26467,33 +23333,6 @@
    "s": 791799,
    "d": 1795630477,
    "a": "Nasa Ben Smegelsky"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sunrise-earth-limb-sw-pacific-ocean.jpg",
-   "t": "Sunrise Earth Limb Sw Pacific Ocean",
-   "w": 3840,
-   "h": 2160,
-   "s": 402841,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sunrise-earth-limb.jpg",
-   "t": "Sunrise Earth Limb",
-   "w": 3840,
-   "h": 2160,
-   "s": 1458518,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/sunset.jpg",
-   "t": "Sunset",
-   "w": 3840,
-   "h": 2160,
-   "s": 697754,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26577,60 +23416,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/the-aurora-australis-arcs-across-the-indian-ocean-south.jpg",
-   "t": "The Aurora Australis Arcs Across The Indian Ocean South",
-   "w": 3840,
-   "h": 2160,
-   "s": 2070224,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-aurora-australis-arcs-over-earth-during-an-active-solar.jpg",
-   "t": "The Aurora Australis Arcs Over Earth During An Active Solar",
-   "w": 3840,
-   "h": 2160,
-   "s": 1793027,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-aurora-australis-blankets-earth-during-an-active-solar.jpg",
-   "t": "The Aurora Australis Blankets Earth During An Active Solar",
-   "w": 3840,
-   "h": 2160,
-   "s": 1887669,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-aurora-australis-streams-across-earth-during-an-active.jpg",
-   "t": "The Aurora Australis Streams Across Earth During An Active",
-   "w": 3840,
-   "h": 2160,
-   "s": 1796729,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-aurora-borealis-blankets-the-earth.jpg",
-   "t": "The Aurora Borealis Blankets The Earth",
-   "w": 3840,
-   "h": 2160,
-   "s": 1988967,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-aurora-borealis-crowns-earth-s-horizon-above-canada.jpg",
-   "t": "The Aurora Borealis Crowns Earth S Horizon Above Canada",
-   "w": 3840,
-   "h": 2160,
-   "s": 1496659,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/the-carina-nebula-from-the-ground--esa-hubble.jpg",
    "t": "The Carina Nebula From The Ground",
    "w": 3426,
@@ -26648,15 +23433,6 @@
    "s": 2151352,
    "d": 1795637039,
    "a": "Esa Webb Weic2612a"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-city-lights-of-new-delhi-india-underneath-a-starry-night.jpg",
-   "t": "The City Lights Of New Delhi India Underneath A Starry Night",
-   "w": 3840,
-   "h": 2160,
-   "s": 2853101,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26680,15 +23456,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/the-earth-s-moon-in-its-waning-gibbous-stage.jpg",
-   "t": "The Earth S Moon In Its Waning Gibbous Stage",
-   "w": 3840,
-   "h": 2160,
-   "s": 579075,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/the-exotic-stellar-population-of-westerlund-1--esa-webb.jpg",
    "t": "The Exotic Stellar Population Of Westerlund",
    "w": 3840,
@@ -26709,15 +23476,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/the-first-rays-of-an-orbital-sunrise-illuminate-earth-s-atmo.jpg",
-   "t": "The First Rays Of An Orbital Sunrise Illuminate Earth S Atmo",
-   "w": 3840,
-   "h": 2160,
-   "s": 174043,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/the-fish-head-nebula-in-false-color-ish--astargazerlostinspace.jpg",
    "t": "The Fish Head Nebula In False Color Ish",
    "w": 3840,
@@ -26725,15 +23483,6 @@
    "s": 1108633,
    "d": 1795632465,
    "a": "Astargazerlostinspace"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-large-magellanic-cloud-and-the-small-magellanic-cloud.jpg",
-   "t": "The Large Magellanic Cloud And The Small Magellanic Cloud",
-   "w": 3840,
-   "h": 2160,
-   "s": 3157781,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26764,33 +23513,6 @@
    "s": 1392996,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-milky-way-rises-above-earth-s-atmospheric-glow.jpg",
-   "t": "The Milky Way Rises Above Earth S Atmospheric Glow",
-   "w": 3840,
-   "h": 2160,
-   "s": 2614701,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-milky-way-spans-the-night-sky-above-a-bright-orange-yell.jpg",
-   "t": "The Milky Way Spans The Night Sky Above A Bright Orange Yell",
-   "w": 3840,
-   "h": 2160,
-   "s": 3448657,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-moon-s-glint-beams-off-the-pacific-ocean.jpg",
-   "t": "The Moon S Glint Beams Off The Pacific Ocean",
-   "w": 3840,
-   "h": 2160,
-   "s": 1414069,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26834,15 +23556,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/the-sun-begins-illuminating-earths-surface-just-after-an-orb.jpg",
-   "t": "The Sun Begins Illuminating Earths Surface Just After An Orb",
-   "w": 3835,
-   "h": 2157,
-   "s": 1141123,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/the-unusual-cluster-terzan--esa-hubble.jpg",
    "t": "The Unusual Cluster Terzan",
    "w": 3340,
@@ -26850,15 +23563,6 @@
    "s": 2268604,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/the-waning-crescent-moon-above-earth-s-horizon.jpg",
-   "t": "The Waning Crescent Moon Above Earth S Horizon",
-   "w": 3835,
-   "h": 2157,
-   "s": 1482176,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -26902,24 +23606,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/triangulum-galaxy-wide.jpg",
-   "t": "Triangulum Galaxy Wide",
-   "w": 3840,
-   "h": 2160,
-   "s": 1386283,
-   "d": 1795545715
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/triangulum-galaxy.jpg",
-   "t": "Triangulum Galaxy",
-   "w": 3840,
-   "h": 2160,
-   "s": 2258381,
-   "d": 1795545715
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/trifid-and-lagoon-nebulae--nsfdoe-vera-c-rubin-observatory.jpg",
    "t": "Trifid And Lagoon Nebulae",
    "w": 3840,
@@ -26950,15 +23636,6 @@
   },
   {
    "c": "space",
-   "f": "wallpapers/space/view-of-the-earth-s-limb-with-an-aurora.jpg",
-   "t": "View Of The Earth S Limb With An Aurora",
-   "w": 3840,
-   "h": 2160,
-   "s": 2814075,
-   "d": 1795630477
-  },
-  {
-   "c": "space",
    "f": "wallpapers/space/visible-image-of-the-carina-nebula--esa-hubble.jpg",
    "t": "Visible Image Of The Carina Nebula",
    "w": 3840,
@@ -26966,15 +23643,6 @@
    "s": 1742949,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/volcanic-terrain-across-the-moon.jpg",
-   "t": "Volcanic Terrain Across The Moon",
-   "w": 3840,
-   "h": 2160,
-   "s": 754625,
-   "d": 1795630477
   },
   {
    "c": "space",
@@ -27045,24 +23713,6 @@
    "s": 1038313,
    "d": 1795630477,
    "a": "Nasa Jpl Caltech Ucla"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/witch-head-nebula.jpg",
-   "t": "Witch Head Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1250217,
-   "d": 1795554011
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/wizard-nebula.jpg",
-   "t": "Wizard Nebula",
-   "w": 3840,
-   "h": 2160,
-   "s": 1057634,
-   "d": 1795545715
   },
   {
    "c": "space",
