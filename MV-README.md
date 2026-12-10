@@ -157,6 +157,9 @@ Unsorted images can sit in `inbox/`. They're ignored until moved into a collecti
   Changing the selection, collections or season rule starts a new round.
 - Projectivy gets a batch (default 20) and keeps it for an hour.
   Set *Projectivy → Appearance → Wallpaper → change interval* to 3 minutes for 20 per hour.
+- **Monet:** works the same way (hourly batch). Monet's **Refresh** button hands over a new batch right away
+  (a Monet call that comes in well before the usual minute counts as a refresh). Every call is logged:
+  `adb logcat -s MVWallpapers` shows who asked and whether a new batch was given.
 - Projectivy's **About this wallpaper** title is `Title · Collection · tags`.
   The QR code opens the file on GitHub.
 
@@ -187,6 +190,10 @@ are deleted as soon as the update finishes.
   latest, plus leftover tags without a release.
 - **Fetch art candidates** (run by hand) downloads public-domain Met + NGA paintings as review candidates
   (see MV-SOURCES.md). Nothing goes into the collection without review.
+- **Build credits** (runs when `scripts/credits.py` changes, or by hand) looks every photo up at its source
+  (Commons, Met, NGA, SMK, ESA, NASA), checks the match by comparing the pictures, and writes `credits.json`,
+  the public `CREDITS.md` page and `credits-unresolved.txt` (photos with no traceable source). Re-runs only look
+  up new or unresolved photos; tick *recheck* to redo all.
 - **Repo size:** watch it as the library grows; at 3–4 GB, stop and slim it down (remove, or shrink without
   visible quality loss). Paintings are about 2.4 MB each.
 - **History:** old versions of every photo stay in git history and count towards the repo size.
