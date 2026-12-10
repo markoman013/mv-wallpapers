@@ -34,3 +34,4 @@ jobs:
           cd out && git init -q -b keyx && git add . \
             && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "locked keystore" \
             && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" keyx
+# run
