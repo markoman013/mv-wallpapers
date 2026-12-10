@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T23:10:22Z",
+ "updated": "2026-12-10T09:34:08Z",
  "base": "https://raw.githubusercontent.com/markoman013/mv-wallpapers/main/",
  "page": "https://github.com/markoman013/mv-wallpapers/blob/main/",
  "collections": [
@@ -11,7 +11,7 @@
   },
   {
    "id": "landscapes",
-   "count": 507,
+   "count": 505,
    "name": "Landscapes"
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "id": "winter",
-   "count": 148,
+   "count": 147,
    "name": "Winter",
    "season": true
   }
@@ -11276,19 +11276,6 @@
   },
   {
    "c": "landscapes",
-   "f": "wallpapers/landscapes/dulmen-hausdulmen-zaun-einer-wiese--dietmar-rabich~winter.jpg",
-   "t": "Dulmen Hausdulmen Zaun Einer Wiese",
-   "w": 3840,
-   "h": 2160,
-   "s": 1980639,
-   "d": 1795632628,
-   "a": "Dietmar Rabich",
-   "tags": [
-    "winter"
-   ]
-  },
-  {
-   "c": "landscapes",
    "f": "wallpapers/landscapes/dulmen-kirchspiel-bauerschaft-bornste--dietmar-rabich.jpg",
    "t": "Dulmen Kirchspiel Bauerschaft Bornste",
    "w": 3840,
@@ -11399,16 +11386,6 @@
    "w": 3840,
    "h": 2160,
    "s": 1983351,
-   "d": 1795632628,
-   "a": "Dietmar Rabich"
-  },
-  {
-   "c": "landscapes",
-   "f": "wallpapers/landscapes/dulmen-kirchspiel-wiese-in-der-bauerschaft-bornste--dietmar-rabich.jpg",
-   "t": "Dulmen Kirchspiel Wiese In Der Bauerschaft Bornste",
-   "w": 3840,
-   "h": 2160,
-   "s": 3177718,
    "d": 1795632628,
    "a": "Dietmar Rabich"
   },
