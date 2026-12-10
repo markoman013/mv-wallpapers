@@ -186,6 +186,33 @@ def added_times() -> dict[str, int]:
     return added
 
 
+# Photos are served from Cloudflare R2 (synced by the "Sync photos to Cloudflare R2" workflow).
+# If R2 doesn't answer for an older photo, the manifest falls back to GitHub so TVs keep working.
+R2_BASE = os.environ.get("R2_PUBLIC", "https://pub-ec7faac8de1c4186a9a264e11d0c3701.r2.dev/")
+# Where the public app sends "Suggest changes" (Cloudflare Worker); empty = suggestions closed.
+SUGGEST_URL = os.environ.get("SUGGEST_URL", "")
+
+
+def media_base(items: list[dict]) -> str:
+    github = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/"
+    if not R2_BASE or not items:
+        return github
+    import urllib.parse
+    import urllib.request
+    # The oldest photo: certainly synced already (new ones may still be uploading).
+    probe = min(items, key=lambda i: i.get("d", 0))["f"]
+    try:
+        req = urllib.request.Request(R2_BASE + urllib.parse.quote(probe), method="HEAD",
+                                     headers={"User-Agent": "mv-walls"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            if r.status == 200:
+                print(f"R2 ok ({probe}): photos served from R2")
+                return R2_BASE
+    except Exception as e:
+        print(f"::warning::R2 check failed ({e}); manifest keeps GitHub links")
+    return github
+
+
 def base_name(rel: str) -> str:
     """'wallpapers/sea/foo~summer.jpg' -> 'foo' (same photo after a move or tag edit)."""
     return rel.rsplit("/", 1)[-1].rsplit(".", 1)[0].split("~")[0]
@@ -292,11 +319,22 @@ def main() -> int:
             if th.as_posix() not in live:
                 th.unlink()
 
+    # Credits (from the Build credits workflow): source and licence per photo, shown in the app.
+    credits_file = ROOT / "credits.json"
+    credits = json.loads(credits_file.read_text()) if credits_file.exists() else {}
+    for it in items:
+        cr = credits.get(it["f"])
+        if cr:
+            it["src"] = cr.get("src", "")
+            if cr.get("lic"):
+                it["lic"] = cr["lic"]
+
     manifest = {
         "version": 1,
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "base": f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/",
+        "base": media_base(items),
         "page": f"https://github.com/{REPO}/blob/{BRANCH}/",
+        "suggest": SUGGEST_URL,
         "collections": collections,
         "items": items,
     }
