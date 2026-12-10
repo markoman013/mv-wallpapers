@@ -95,6 +95,31 @@ Unsorted images can sit in `inbox/`. They're ignored until moved into a collecti
 - **Mac mirrors GitHub:** whatever is deleted on GitHub (from the TV too) is moved to
   `MV Wallpapers/_Deleted` on the Mac, unless it was a mistake.
 
+## Hosting: Cloudflare R2
+
+- Photos and thumbnails are served from the R2 bucket **`mv-walls`** at
+  `https://pub-ec7faac8de1c4186a9a264e11d0c3701.r2.dev/` (the manifest's `base`). GitHub stays the source of truth:
+  add, delete, move and tag here as before.
+- **Sync photos to Cloudflare R2** runs after every *Process wallpapers* run: uploads new/changed files and removes
+  deleted ones. Secrets: `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_ENDPOINT` (token "MV Walls GitHub",
+  Object Read & Write on `mv-walls` only).
+- **Size guard:** free tier is 10 GB. Over **8 GB** the sync warns; over **9 GB** it uploads nothing until photos are
+  removed or shrunk. The admin app shows the size under Settings → Library info.
+- *Process wallpapers* checks that R2 serves the oldest photo before writing the R2 address into the manifest;
+  if R2 doesn't answer, the manifest falls back to GitHub links so TVs keep working.
+
+## Two apps
+
+- **MV Walls ADMIN** (private repo `mv-walls-admin`): Marko's app, with GitHub editing (Move, Edit tags, Delete,
+  token), marked "· Admin" in menus. Signed with the original key (`MV_KEYSTORE_BASE64` there).
+- **MV Walls** (public, built here by *Build MV Walls (public app)* from `plugin/` with `-Pedition=public`):
+  no GitHub editing; **Suggest changes** instead, which posts to the Cloudflare Worker in `cloudflare/` and
+  becomes one GitHub issue per photo (label `suggestion`), reviewed by hand. Own package (`com.mv.walls`) and key
+  (`MV_PUBLIC_KEYSTORE_BASE64` + `MV_PUBLIC_KEYSTORE_PASSWORD`), so both apps can be installed side by side.
+- Same code for both; the edition decides. Every change goes to the admin app first, then to `plugin/` here
+  only after Marko has tested it and said so.
+- Each user's settings stay on their own TV; nothing syncs between users.
+
 ## The plugin
 
 ### Screens
