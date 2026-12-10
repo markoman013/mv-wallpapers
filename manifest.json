@@ -1,8 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-10T19:22:03Z",
- "base": "https://raw.githubusercontent.com/markoman013/mv-walls/main/",
+ "updated": "2026-12-10T20:28:28Z",
+ "base": "https://pub-ec7faac8de1c4186a9a264e11d0c3701.r2.dev/",
  "page": "https://github.com/markoman013/mv-walls/blob/main/",
+ "suggest": "",
  "collections": [
   {
    "id": "architecture",
