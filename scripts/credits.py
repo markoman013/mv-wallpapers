@@ -422,7 +422,10 @@ def main() -> int:
     credits: dict = json.loads(path.read_text()) if path.exists() and not RECHECK else {}
     live = {it["f"] for it in items}
     credits = {f: v for f, v in credits.items() if f in live}  # drop deleted photos
-    todo = [it for it in items if it["f"] not in credits]
+    tried_path = Path("credits-tried.json")  # looked up without success (skipped unless RECHECK)
+    tried: set = set(json.loads(tried_path.read_text())) if tried_path.exists() and not RECHECK else set()
+    tried &= live
+    todo = [it for it in items if it["f"] not in credits and it["f"] not in tried]
     print(f"{len(items)} photos, {len(todo)} to look up")
     if any(it["c"] == "art" for it in todo):
         load_nga()
@@ -432,8 +435,12 @@ def main() -> int:
 
     def run(it):
         nonlocal done
+        if time.time() > DEADLINE:
+            return  # out of time: left for the next pass
         r = resolve(it)
         with LOCK:
+            if not r:
+                tried.add(it["f"])
             done += 1
             if r:
                 credits[it["f"]] = r
@@ -448,10 +455,13 @@ def main() -> int:
         run(it)
 
     path.write_text(json.dumps(credits, indent=0, ensure_ascii=False, sort_keys=True))
+    tried_path.write_text(json.dumps(sorted(tried), indent=0))
+    left = sum(1 for it in items if it["f"] not in credits and it["f"] not in tried)
+    Path(".credits-left").write_text(str(left))
     write_page(items, credits)
     missing = sorted(it["f"] for it in items if it["f"] not in credits)
     Path("credits-unresolved.txt").write_text("\n".join(missing) + ("\n" if missing else ""))
-    print(f"\nresolved {len(items) - len(missing)} of {len(items)}; unresolved {len(missing)}")
+    print(f"\nresolved {len(items) - len(missing)} of {len(items)}; unresolved {len(missing)}; still to look up {left}")
     summ = os.environ.get("GITHUB_STEP_SUMMARY")
     if summ:
         with open(summ, "a") as fh:

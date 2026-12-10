@@ -1,0 +1,67 @@
+name: Sync photos to Cloudflare R2
+
+# Mirrors wallpapers/ and thumbs/ to the R2 bucket "mv-walls" (served at the r2.dev URL in
+# manifest.json's "base"). Runs after every Process wallpapers run, or by hand.
+# Size guard: the free tier is 10 GB. Over 8 GB the run warns; over 9 GB it refuses to upload.
+
+on:
+  workflow_run:
+    workflows: ["Process wallpapers"]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/r2.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      R2: ${{ secrets.R2_ENDPOINT }}
+      BUCKET: mv-walls
+      WARN_GB: "8"
+      STOP_GB: "9"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            wallpapers
+            thumbs
+          sparse-checkout-cone-mode: false
+
+      - name: Size guard
+        run: |
+          BYTES=$(du -sb wallpapers thumbs | awk '{s+=$1} END {print s}')
+          GB=$(awk "BEGIN {printf \"%.2f\", $BYTES/1073741824}")
+          echo "Library: $GB GB (free tier 10 GB)" | tee -a "$GITHUB_STEP_SUMMARY"
+          if awk "BEGIN {exit !($GB >= $STOP_GB)}"; then
+            echo "::error::Library is $GB GB, over the $STOP_GB GB stop line. Nothing uploaded. Remove or shrink photos first."
+            exit 1
+          fi
+          if awk "BEGIN {exit !($GB >= $WARN_GB)}"; then
+            echo "::warning::Library is $GB GB, past the $WARN_GB GB warning line (free tier 10 GB)."
+            echo "**Warning:** past $WARN_GB GB." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload new and changed, remove deleted
+        run: |
+          # --size-only: photos never change in place without a new size or name, and it skips
+          # re-uploading everything just because git checkout gave the files new dates.
+          for d in wallpapers thumbs; do
+            aws s3 sync "$d" "s3://$BUCKET/$d" --endpoint-url "$R2" --delete --size-only \
+              --only-show-errors --cache-control "public, max-age=31536000, immutable"
+          done
+          N=$(aws s3 ls "s3://$BUCKET/wallpapers/" --recursive --endpoint-url "$R2" | wc -l)
+          echo "Photos on R2: $N" | tee -a "$GITHUB_STEP_SUMMARY"
