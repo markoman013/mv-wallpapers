@@ -1,0 +1,65 @@
+name: Build credits
+
+# Looks up every wallpaper at its source (Wikimedia Commons, Met, NGA, SMK, ESA, NASA) and writes
+# credits.json, CREDITS.md and credits-unresolved.txt. Only new or unresolved photos are looked up,
+# unless "recheck" is ticked.
+
+on:
+  workflow_dispatch:
+    inputs:
+      recheck:
+        description: Look up every photo again (not just new or unresolved ones)
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "scripts/credits.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: credits
+  cancel-in-progress: false
+
+jobs:
+  credits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            manifest.json
+            thumbs
+            scripts
+            credits.json
+            CREDITS.md
+            credits-unresolved.txt
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet Pillow
+      - name: NGA open data
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/NationalGalleryOfArt/opendata nga
+          git -C nga sparse-checkout set data
+      - name: Look up sources
+        env:
+          RECHECK: ${{ inputs.recheck || 'false' }}
+          RUN_SECONDS: "18600"
+        run: python scripts/credits.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add credits.json CREDITS.md credits-unresolved.txt
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Update credits [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
