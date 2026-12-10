@@ -1,0 +1,36 @@
+name: Key handover (one-off)
+
+# Locks the signing keystore with a public key so it can be moved to mv-walls-admin.
+# Only the matching private key (not in this repo) can open it. Deleted after use.
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/keyx.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/keyx
+      - name: Lock and publish to branch keyx
+        env:
+          KS: ${{ secrets.MV_KEYSTORE_BASE64 }}
+        run: |
+          set -e
+          umask 077
+          printf '%s' "$KS" > ks.b64
+          test -s ks.b64
+          openssl rand -out k.bin 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in ks.b64 -out ks.enc -pass file:k.bin
+          openssl pkeyutl -encrypt -pubin -inkey .github/keyx/pub.pem -pkeyopt rsa_padding_mode:oaep -in k.bin -out k.enc
+          sha256sum ks.b64 | cut -d' ' -f1 > ks.sha256
+          rm -f ks.b64 k.bin
+          mkdir out && mv ks.enc k.enc ks.sha256 out/
+          cd out && git init -q -b keyx && git add . \
+            && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "locked keystore" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" keyx
