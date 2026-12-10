@@ -442,7 +442,7 @@ object WallpaperLibrary {
     }
 
     /** Next batch of wallpapers for Projectivy, advancing the shuffle bag. */
-    fun nextBatch(context: Context): List<Wallpaper> {
+    fun nextBatch(context: Context, newBatch: Boolean = false): List<Wallpaper> {
         synchronized(lock) {
             val library = load(context) ?: return emptyList()
             val byPath = eligible(library).associateBy { it.path }
@@ -471,7 +471,8 @@ object WallpaperLibrary {
             val pool = if (pinned) library.items.associateBy { it.path } else byPath
             val current = readList(prefs.getString(KEY_CURRENT, null)).filter { it in pool }
             val age = now - prefs.getLong(KEY_CURRENT_AT, 0L)
-            if (current.isNotEmpty() && age in 0 until BATCH_LIFETIME_MS) {
+            // newBatch = the launcher's manual refresh button (Monet): skip the hour and pick a new batch.
+            if (!newBatch && current.isNotEmpty() && age in 0 until BATCH_LIFETIME_MS) {
                 return build(library, current.mapNotNull { pool[it] })
             }
 
