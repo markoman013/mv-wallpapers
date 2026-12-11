@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T20:28:28Z",
+ "updated": "2026-12-11T19:33:32Z",
  "base": "https://pub-ec7faac8de1c4186a9a264e11d0c3701.r2.dev/",
  "page": "https://github.com/markoman013/mv-walls/blob/main/",
  "suggest": "",
@@ -27,7 +27,7 @@
   },
   {
    "id": "space",
-   "count": 275,
+   "count": 274,
    "name": "Space"
   },
   {
@@ -21241,16 +21241,6 @@
    "s": 1741411,
    "d": 1795637039,
    "a": "Esa Hubble"
-  },
-  {
-   "c": "space",
-   "f": "wallpapers/space/aurora-australis-airglow-terminator-view-taken-by-the-expedi--mike-fossum.jpg",
-   "t": "Aurora Australis Airglow Terminator View Taken By The Expedi",
-   "w": 3840,
-   "h": 2160,
-   "s": 2597828,
-   "d": 1795630477,
-   "a": "Mike Fossum"
   },
   {
    "c": "space",
